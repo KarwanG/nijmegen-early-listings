@@ -1,0 +1,62 @@
+name: hourly-check
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour (GitHub may start it some minutes late)
+  workflow_dispatch:
+
+concurrency:
+  group: hourly-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write   # commit the data
+      actions: write    # disable itself after 14 days
+      pages: write      # publish the live page
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Check all sources
+        id: run
+        run: python scraper/run.py
+        env:
+          FUNDA_IMAP_USER: ${{ secrets.FUNDA_IMAP_USER }}
+          FUNDA_IMAP_PASSWORD: ${{ secrets.FUNDA_IMAP_PASSWORD }}
+          FUNDA_IMAP_HOST: ${{ secrets.FUNDA_IMAP_HOST }}
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "Data: check at $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Stop after 14 days
+        if: steps.run.outputs.finished == 'true'
+        run: gh workflow disable hourly-check.yml --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
