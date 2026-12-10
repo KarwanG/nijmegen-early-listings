@@ -152,5 +152,82 @@
     0
    ]
   }
+ },
+ {
+  "t": "2026-12-10T18:12:38Z",
+  "s": {
+   "Hans Janssen": [
+    "ok",
+    305,
+    133,
+    0
+   ],
+   "Kolmeijer": [
+    "ok",
+    48,
+    35,
+    0
+   ],
+   "InBeeld": [
+    "ok",
+    287,
+    259,
+    0
+   ],
+   "Rob Disbergen": [
+    "ok",
+    6,
+    6,
+    0
+   ],
+   "Driessen": [
+    "ok",
+    100,
+    28,
+    0
+   ],
+   "ST Makelaars": [
+    "ok",
+    44,
+    19,
+    0
+   ],
+   "Wonen met Rutger": [
+    "ok",
+    43,
+    15,
+    0
+   ],
+   "Hestia": [
+    "ok",
+    138,
+    97,
+    0
+   ],
+   "Level2": [
+    "ok",
+    22,
+    19,
+    0
+   ],
+   "Soeteman": [
+    "ok",
+    58,
+    51,
+    0
+   ],
+   "Funda (website)": [
+    "blocked (captcha)",
+    0,
+    0,
+    0
+   ],
+   "Funda (alert emails)": [
+    "ok",
+    0,
+    0,
+    0
+   ]
+  }
  }
 ]
