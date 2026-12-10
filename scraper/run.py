@@ -30,7 +30,8 @@ TEST_DAYS = 14
 NOT_NEW = re.compile(r"verkocht|verhuurd|onder bod|onder voorbehoud|onder optie|o\.v\.|in verhuur")
 CSV_FIELDS = ["address_key", "address", "agent", "price", "first_seen_agent", "first_seen_funda",
               "hours_earlier", "agent_url", "funda_url", "existing", "postcode", "city",
-              "agent_status", "agent_date", "funda_via"]
+              "agent_status", "agent_date", "funda_via", "verdict", "hours_earlier_min",
+              "hours_earlier_max", "agent_prev_check", "funda_window_start"]
 
 
 def iso(dt):
@@ -82,7 +83,8 @@ def new_house(address, city, pc):
             "postcode": pc, "agent": "", "price": None, "first_seen_agent": None,
             "first_seen_funda": None, "hours_earlier": None, "agent_url": "", "funda_url": "",
             "existing": False, "agent_status": "", "agent_date": "", "funda_via": "",
-            "last_seen_agent": None}
+            "last_seen_agent": None, "agent_prev_check": None, "funda_window_start": None,
+            "verdict": "", "hours_earlier_min": None, "hours_earlier_max": None}
 
 
 def main():
@@ -91,6 +93,8 @@ def main():
     book_data = load(HOUSES_JSON, {"meta": {}, "houses": []})
     meta, book = book_data["meta"], Book(book_data["houses"])
     state = load(STATE_JSON, {"baseline": {}, "funda_email_ids": []})
+    last_ok = state.setdefault("last_ok", {})          # last successful check per source
+    alert_times = set(state.setdefault("funda_alert_times", []))  # Funda emails with houses
     first_run = not meta.get("started_utc")
     if first_run:
         meta["started_utc"] = iso(now)
@@ -137,6 +141,8 @@ def main():
                     h["first_seen_agent"] = iso(now)
                     h["agent"], h["agent_url"] = name, it["url"]
                     h["agent_date"] = it["agent_date"]
+                    # The house was not there at the previous good check of this site.
+                    h["agent_prev_check"] = last_ok.get(name)
                 if h["agent"] == name:
                     h["agent_status"] = it["status"]
                     h["last_seen_agent"] = iso(now)
@@ -147,6 +153,7 @@ def main():
             if not items:
                 row["status"] = "0 listings"
             state["baseline"].setdefault(name, iso(now))
+            last_ok[name] = iso(now)
         except Exception as e:  # one broken site must not stop the others
             row["status"], row["error"] = "error", f"{type(e).__name__}: {e}"[:300]
         row["seconds"] = round(time.time() - t0, 1)
@@ -167,9 +174,11 @@ def main():
             if status == "ok":
                 baseline = "Funda (website)" not in state["baseline"]
                 for g in got:
-                    g.update(time=iso(now), via="web", baseline=baseline)
+                    g.update(time=iso(now), via="web", baseline=baseline,
+                             window_start=last_ok.get("Funda (website)"))
                 funda_items += got
                 state["baseline"].setdefault("Funda (website)", iso(now))
+                last_ok["Funda (website)"] = iso(now)
         except Exception as e:
             row["status"], row["error"] = "error", f"{type(e).__name__}: {e}"[:300]
         row["seconds"] = round(time.time() - t0, 1)
@@ -188,6 +197,7 @@ def main():
         row["status"], row["pages"], row["listings_total"] = status, n_mails, len(got)
         for g in got:
             g.update(via="email", baseline=False)
+            alert_times.add(g["time"])
         funda_items += got
         if n_mails:
             fmeta["emails_read"] = fmeta.get("emails_read", 0) + n_mails
@@ -211,15 +221,21 @@ def main():
             book.add(h)
         if not h["first_seen_funda"]:  # set once, never overwritten
             h["first_seen_funda"], h["funda_url"], h["funda_via"] = g["time"], g["url"], g["via"]
+            if g["via"] == "web":
+                h["funda_window_start"] = g.get("window_start")
     for r in run_rows:
         if r["source"].startswith("Funda"):
             r["listings_nijmegen_koop"] = sum(1 for g in funda_items if funda.keep(g)
                                               and g["via"] == ("web" if "website" in r["source"] else "email"))
 
     # ---- derived values
+    state["funda_alert_times"] = sorted(alert_times)
     for h in book.houses:
         a, f = parse_iso(h["first_seen_agent"]), parse_iso(h["first_seen_funda"])
         h["hours_earlier"] = round((f - a).total_seconds() / 3600, 1) if a and f else None
+        if f and h.get("funda_via") == "email":
+            h["funda_window_start"] = previous_alert(alert_times, h["first_seen_funda"])
+        judge(h)
 
     meta["last_run_utc"] = iso(now)
     meta["runs"] = meta.get("runs", 0) + 1
@@ -243,6 +259,44 @@ def main():
                                      for r in run_rows}})
     save_json(RUNS_JSON, runs[-24 * (TEST_DAYS + 2):])
     _github_output("finished", "false")
+
+
+def previous_alert(alert_times, t):
+    """Funda put the house online after the previous alert email (which did not have it)
+    and before this one. With no earlier alert known, assume a daily email: 24 h before."""
+    earlier = [x for x in alert_times if x < t]
+    if earlier:
+        return max(earlier)
+    return iso(parse_iso(t) - timedelta(hours=24))
+
+
+def judge(h):
+    """Verdict that is honest about what we cannot know.
+
+    Agent site: the house appeared between the previous good check of that site (Ap) and the
+    check that found it (A). Funda: between W (previous alert email / previous check) and F.
+    agent_first: A <= W (agent had it before Funda could have had it)
+    funda_first: Ap >= F (Funda had it before the agent could have had it)
+    unclear:     the two time windows overlap: too close to call.
+    hours_earlier_min/max: how much earlier the agent was (negative = Funda earlier)."""
+    a, f = parse_iso(h.get("first_seen_agent")), parse_iso(h.get("first_seen_funda"))
+    h["hours_earlier_min"] = h["hours_earlier_max"] = None
+    if not a:
+        h["verdict"] = "other_agent" if f else ""
+        return
+    if not f:
+        h["verdict"] = "only_agent"
+        return
+    ap = parse_iso(h.get("agent_prev_check")) or a - timedelta(hours=1)
+    w = parse_iso(h.get("funda_window_start")) or f - timedelta(hours=1)
+    hrs = lambda d: round(d.total_seconds() / 3600, 1)
+    h["hours_earlier_min"], h["hours_earlier_max"] = hrs(w - a), hrs(f - ap)
+    if a <= w:
+        h["verdict"] = "agent_first"
+    elif ap >= f:
+        h["verdict"] = "funda_first"
+    else:
+        h["verdict"] = "unclear"
 
 
 def _github_output(k, v):

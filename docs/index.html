@@ -84,7 +84,11 @@
       and Funda (Nijmegen incl. Lent and Oosterhout, koop only). It stores only address, price and links.
       Houses already listed when the test started are left out. "First seen" is the hourly check that
       first found the house, so times are accurate to about one hour.</p>
-    <p><b>Status.</b> "Agent first" and "Funda first" need at least 1 hour difference; less than that is "Same hour".
+    <p><b>Sure or not?</b> Funda sends its alerts by email about once a day, and the agent sites are checked
+      once an hour, so each time is really a window ("between … and …"). <b>Agent first</b> means the agent site
+      had the house before the Funda window even started, so it is certain. <b>Funda first</b> means Funda had it
+      before the agent site could have. When the two windows overlap it is <b>too close to call</b>.
+      The head start is shown as a range: at least – at most.
       "Only on agent site" means not on Funda (yet); after 7 days it counts as "not on Funda after 7 days".</p>
     <p>Data: <a href="data/houses.csv">houses.csv</a> · <a href="data/houses.json">houses.json</a> ·
       <a href="data/runs.csv">runs log</a>. Page refreshes itself every 5 minutes.</p>
@@ -106,15 +110,19 @@ const median = a => { if (!a.length) return null; const s = [...a].sort((x, y) =
 const hrs = h => h == null ? "–" : (Math.abs(h) >= 48 ? (h / 24).toFixed(1) + " d" : h.toFixed(1) + " h");
 const safeUrl = u => /^https:\/\//.test(u || "") ? u : "";
 
+const rng = (a, b) => a == null || b == null ? "–" : (Math.abs(b) >= 48 ? `${(a / 24).toFixed(1)}–${(b / 24).toFixed(1)} d` : `${a.toFixed(1)}–${b.toFixed(1)} h`);
+const fromTo = (a, b, tz) => `${fmt(a, tz)} – ${fmt(b, tz)}`;
+
+// verdict comes from the script (run.py judge): honest about what an hourly check and a
+// daily Funda email can and cannot tell.
 function classify(h) {
-  if (!h.first_seen_agent) return {k: "other", t: "On Funda (other agent)", c: "b-grey"};
-  if (h.first_seen_funda) {
-    const d = h.hours_earlier;
-    if (d >= 1) return {k: "agent", t: `Agent first, +${hrs(d)}`, c: "b-good"};
-    if (d <= -1) return {k: "funda", t: `Funda first (${hrs(-d)} earlier)`, c: "b-bad"};
-    return {k: "same", t: "Same hour", c: "b-mid"};
-  }
-  const age = (Date.now() - new Date(h.first_seen_agent)) / H;
+  const v = h.verdict || (h.first_seen_agent ? (h.first_seen_funda ? "unclear" : "only_agent") : "other_agent");
+  const lo = h.hours_earlier_min, hi = h.hours_earlier_max;
+  if (v === "other_agent") return {k: "other", t: "On Funda (other agent)", c: "b-grey"};
+  if (v === "agent_first") return {k: "agent", t: `Agent first: ${rng(Math.max(lo, 0), hi)} earlier`, c: "b-good"};
+  if (v === "funda_first") return {k: "funda", t: `Funda first: ${rng(Math.max(-hi, 0), -lo)} earlier`, c: "b-bad"};
+  if (v === "unclear") return {k: "same", t: "Too close to call", c: "b-mid"};
+  const age = Math.max(0, (Date.now() - new Date(h.first_seen_agent)) / H);
   if (age >= 24 * 7) return {k: "only", t: "Not on Funda after 7 days", c: "b-info", age};
   return {k: "only", t: `Only on agent site (${hrs(age)})`, c: "b-info", age};
 }
@@ -140,26 +148,25 @@ function render() {
   const tracked = fresh.filter(h => h.first_seen_agent);
   const cls = tracked.map(h => ({h, c: classify(h)}));
   const n = k => cls.filter(x => x.c.k === k).length;
-  const matched = tracked.filter(h => h.first_seen_funda && h.hours_earlier != null);
-  const agentFirst = matched.filter(h => h.hours_earlier >= 1).map(h => h.hours_earlier);
-  const medAll = median(matched.map(h => h.hours_earlier));
-  const medFirst = median(agentFirst);
+  const sure = cls.filter(x => x.c.k === "agent").map(x => x.h);
+  const medLo = median(sure.map(h => Math.max(h.hours_earlier_min, 0)));
+  const medHi = median(sure.map(h => h.hours_earlier_max));
   const seven = cls.filter(x => x.c.k === "only" && x.c.age >= 24 * 7).length;
   const other = fresh.filter(h => !h.first_seen_agent).length;
   const tiles = [
     ["", tracked.length, "new houses found (10 agents)"],
-    ["good", n("agent"), "on an agent site first"],
-    ["bad", n("funda"), "on Funda first"],
-    ["mid", n("same"), "same hour on both"],
+    ["good", n("agent"), "surely on an agent site first"],
+    ["bad", n("funda"), "surely on Funda first"],
+    ["mid", n("same"), "too close to call"],
     ["", n("only"), `still only on agent site${seven ? ` (${seven} for 7+ days)` : ""}`],
-    ["good", hrs(medFirst), `median hours earlier (when agent first)${medAll != null ? ` · all: ${hrs(medAll)}` : ""}`],
+    ["good", medLo == null ? "–" : rng(medLo, medHi), "median head start when the agent was surely first (at least – at most)"],
     ["", other, "new on Funda from other agents"],
     ["small", fmt(META.last_run_utc, "Europe/Amsterdam"), `last check (NL) · ${fmt(META.last_run_utc, "Asia/Kuala_Lumpur")} MY`],
   ];
   document.getElementById("tiles").innerHTML = tiles.map(([c, v, l]) =>
     `<div class="tile ${c}"><div class="n">${esc(v)}</div><div class="l">${esc(l)}</div></div>`).join("");
 
-  const chips = [["all", "All"], ["agent", "Agent first"], ["same", "Same hour"], ["funda", "Funda first"],
+  const chips = [["all", "All"], ["agent", "Agent first"], ["same", "Too close to call"], ["funda", "Funda first"],
                  ["only", "Only on agent site"], ["other", "Other agents"]];
   document.getElementById("chips").innerHTML = chips.map(([k, t]) =>
     `<button class="chip ${FILTER === k ? "on" : ""}" data-k="${k}">${t}</button>`).join("");
@@ -169,29 +176,35 @@ function render() {
     .sort((a, b) => (b.h.first_seen_agent || b.h.first_seen_funda || "").localeCompare(a.h.first_seen_agent || a.h.first_seen_funda || ""));
   document.getElementById("feed").innerHTML = rows.length ? rows.map(({h, c}) => {
     const au = safeUrl(h.agent_url), fu = safeUrl(h.funda_url);
+    const ag = h.first_seen_agent ? `Agent site: first seen ${both(h.first_seen_agent)}` : "";
+    const w = h.funda_window_start;
+    const fd = !h.first_seen_funda ? "" : (w
+      ? `Funda: online between ${fromTo(w, h.first_seen_funda, "Europe/Amsterdam")} NL · ${fromTo(w, h.first_seen_funda, "Asia/Kuala_Lumpur")} MY${h.funda_via === "email" ? " (alert email)" : ""}`
+      : `Funda: first seen ${both(h.first_seen_funda)}`);
     return `<div class="row">
       <div><div class="addr">${esc(h.address)}</div>
         <div class="meta">${esc(h.city)}${h.postcode ? " · " + esc(h.postcode) : ""} · ${esc(h.agent || "other agent")}</div></div>
       <div class="price">${euro(h.price)}<div><span class="badge ${c.c}">${esc(c.t)}</span></div></div>
-      <div class="times">${h.first_seen_agent ? `Agent site: ${both(h.first_seen_agent)}` : ""}${h.first_seen_agent && h.first_seen_funda ? "<br>" : ""}${h.first_seen_funda ? `Funda: ${both(h.first_seen_funda)}` : ""}</div>
+      <div class="times">${ag}${ag && fd ? "<br>" : ""}${fd}</div>
       <div class="links">${au ? `<a href="${esc(au)}" target="_blank" rel="noopener">Agent page ↗</a>` : ""}${fu ? `<a href="${esc(fu)}" target="_blank" rel="noopener">Funda page ↗</a>` : ""}</div>
     </div>`;
   }).join("") : `<div class="empty">${fresh.length ? "Nothing in this filter yet." : "No new houses yet. Everything listed at the start is left out; new houses appear here after the next checks."}</div>`;
 
   const agents = (META.agents || []).map(a => a.name);
   const ar = agents.map(name => {
-    const hs = tracked.filter(h => h.agent === name);
-    const m = hs.filter(h => h.first_seen_funda);
-    const first = m.filter(h => h.hours_earlier >= 1);
-    const before = hs.filter(h => !h.first_seen_funda || h.hours_earlier >= 1).length;
-    return {name, n: hs.length, before, share: hs.length ? Math.round(100 * before / hs.length) : null,
-            med: median(first.map(h => h.hours_earlier)), only: hs.filter(h => !h.first_seen_funda).length};
+    const hs = cls.filter(x => x.h.agent === name);
+    const k = key => hs.filter(x => x.c.k === key).length;
+    const s = hs.filter(x => x.c.k === "agent").map(x => x.h);
+    const decided = k("agent") + k("funda") + k("same");
+    return {name, n: hs.length, first: k("agent"), same: k("same"), funda: k("funda"), only: k("only"),
+            share: decided ? Math.round(100 * k("agent") / decided) : null,
+            lo: median(s.map(h => Math.max(h.hours_earlier_min, 0))), hi: median(s.map(h => h.hours_earlier_max))};
   }).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
   document.getElementById("agents").innerHTML =
-    `<tr><th>Agent</th><th class="num">New houses</th><th class="num">Before Funda</th><th class="num">Median hours earlier</th><th class="num">Still only on agent site</th></tr>` +
+    `<tr><th>Agent</th><th class="num">New houses</th><th class="num">Surely first</th><th class="num">Too close</th><th class="num">Funda first</th><th class="num">Only on agent site</th><th class="num">Median head start</th></tr>` +
     ar.map(a => `<tr><td>${esc(a.name)}</td><td class="num">${a.n}</td>
-      <td class="num">${a.share == null ? "–" : `${a.share}% (${a.before})`}</td>
-      <td class="num">${hrs(a.med)}</td><td class="num">${a.only}</td></tr>`).join("");
+      <td class="num">${a.first}${a.share == null ? "" : ` (${a.share}%)`}</td><td class="num">${a.same}</td>
+      <td class="num">${a.funda}</td><td class="num">${a.only}</td><td class="num">${a.lo == null ? "–" : rng(a.lo, a.hi)}</td></tr>`).join("");
 
   const last = RUNS[RUNS.length - 1], recent = RUNS.slice(-24);
   const srcs = last ? Object.keys(last.s) : [];

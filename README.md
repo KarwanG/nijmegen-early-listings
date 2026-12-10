@@ -46,6 +46,20 @@ The moment the mailbox received the alert is the Funda time. Set these repo secr
 
 Only emails received after the test started are used; only a hash of each email id is stored.
 
+## Sure or too close to call
+
+Funda's email alerts come about once a day and the agent sites are checked once an hour, so each
+"first seen" time is really a window:
+
+- agent site: between the previous good check of that site (`agent_prev_check`) and `first_seen_agent`
+- Funda: between the previous Funda alert email (`funda_window_start`; 24 h earlier if none is known)
+  and `first_seen_funda`
+
+`verdict` is `agent_first` only when the agent site had the house before the Funda window started,
+`funda_first` only when Funda had it before the agent window started, otherwise `unclear`
+(too close to call). `hours_earlier_min` / `hours_earlier_max` give the agent's head start as a
+range (negative = Funda earlier). `hours_earlier` is the plain difference of the two first-seen times.
+
 ## Run by hand
 
 Actions tab → hourly-check → Run workflow. Locally: `pip install -r requirements.txt` then
