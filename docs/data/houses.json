@@ -50,8 +50,8 @@
    "emails_read": 1,
    "last_email_utc": null
   },
-  "last_run_utc": "2026-12-10T18:12:38Z",
-  "runs": 3
+  "last_run_utc": "2026-12-10T18:15:20Z",
+  "runs": 4
  },
  "houses": [
   {
@@ -70,7 +70,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "sintcanisiussingel6",
@@ -88,7 +88,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "marienburgsestraat17",
@@ -106,7 +106,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "gerardnoodtstraat129a13",
@@ -124,7 +124,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "moormannstraat168",
@@ -142,7 +142,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "burghardtvandenberghstraat109",
@@ -160,7 +160,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "brederostraat59",
@@ -178,7 +178,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "oudemolenweg283",
@@ -196,7 +196,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "lankforst2908",
@@ -214,7 +214,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "tooropstraat224",
@@ -232,7 +232,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "malvert6367",
@@ -250,7 +250,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "polderstraat16",
@@ -268,7 +268,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "gerardnoodtstraat129a14",
@@ -286,7 +286,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "ubbergseveldweg187",
@@ -304,7 +304,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "bosduifstraat10",
@@ -322,7 +322,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "beverweg62",
@@ -340,7 +340,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "tinevastbinderhof20",
@@ -358,7 +358,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "graafseweg252",
@@ -376,7 +376,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "rodekruislaan76",
@@ -394,7 +394,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "silostraat155",
@@ -412,7 +412,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "fransestraat77",
@@ -430,7 +430,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "fransestraat77c",
@@ -448,7 +448,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "fransestraat77e",
@@ -466,7 +466,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "molenweg90",
@@ -484,7 +484,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "demeeuwseacker2017",
@@ -502,7 +502,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "burghardtvandenberghstraat60a",
@@ -520,7 +520,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "silostraat49",
@@ -538,7 +538,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "silostraat159",
@@ -556,7 +556,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "burghardtvandenberghstraat109a",
@@ -574,7 +574,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "oudemolenweg287",
@@ -592,7 +592,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "silostraat151",
@@ -610,7 +610,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "graafseweg247n",
@@ -628,7 +628,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "mesdagstraat11",
@@ -646,7 +646,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "horstacker1526",
@@ -664,7 +664,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "havenweg34",
@@ -682,7 +682,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "prikklokstraat14",
@@ -700,7 +700,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "oasisstraat107",
@@ -718,7 +718,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "prikklokstraat24",
@@ -736,7 +736,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "muldersweg61",
@@ -754,7 +754,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "muldersweg103",
@@ -772,7 +772,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "degeerkamp1644",
@@ -790,7 +790,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "niersstraat48",
@@ -808,7 +808,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "hillekensacker2153",
@@ -826,7 +826,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "meijhorst3356",
@@ -844,7 +844,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "villandry1",
@@ -862,7 +862,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "vanboetzelaerstraat5",
@@ -880,7 +880,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "molenstraat49b",
@@ -898,7 +898,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "triangelstraat63",
@@ -916,7 +916,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "hatertseweg735",
@@ -934,7 +934,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "hatertseweg805",
@@ -952,7 +952,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "batavierenweg98",
@@ -970,7 +970,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "castellastraat17",
@@ -988,7 +988,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "ziekerstraat10d",
@@ -1006,7 +1006,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "derdewalstraat49",
@@ -1024,7 +1024,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "graadtvanroggenstraat143",
@@ -1042,7 +1042,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "aldenhof6147",
@@ -1060,7 +1060,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "laanvanoostindie112",
@@ -1078,7 +1078,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "laanvanoostindie102",
@@ -1096,7 +1096,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "groesbeekseweg446",
@@ -1114,7 +1114,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "staringstraat13",
@@ -1132,7 +1132,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "henrydunantstraat52",
@@ -1150,7 +1150,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "nieuwstraat16a",
@@ -1168,7 +1168,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "javastraat51",
@@ -1186,7 +1186,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "smaragdstraat18",
@@ -1204,7 +1204,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "derdewalstraat89",
@@ -1222,7 +1222,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "hillekensacker3051",
@@ -1240,7 +1240,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "faradaystraat5",
@@ -1258,7 +1258,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "etudestraat11",
@@ -1276,7 +1276,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "dommervanpoldersveldtweg34",
@@ -1294,7 +1294,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "jonagoldstraat63",
@@ -1312,7 +1312,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "bongerdstraat20",
@@ -1330,7 +1330,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "jandewittstraat6",
@@ -1348,7 +1348,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "tooropstraat166app4",
@@ -1366,7 +1366,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "graafseweg87",
@@ -1384,7 +1384,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "dekluijskamp1029",
@@ -1402,7 +1402,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "slotemakerdebruineweg7",
@@ -1420,7 +1420,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "lankforst1488",
@@ -1438,7 +1438,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "postdwarsweg12",
@@ -1456,7 +1456,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "vanlimburgstirumstraat9",
@@ -1474,7 +1474,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "dominicanenstraat30",
@@ -1492,7 +1492,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "vannispenstraat186a",
@@ -1510,7 +1510,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "graafseweg335",
@@ -1528,7 +1528,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "beijensstraat72",
@@ -1546,7 +1546,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "cortvanderlindenstraat106",
@@ -1564,7 +1564,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "sintannastraat96",
@@ -1582,7 +1582,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "koolwitjeshof20",
@@ -1600,7 +1600,7 @@
    "agent_status": "nieuw",
    "agent_date": "2026-12-05",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "aldenhof6165",
@@ -1618,7 +1618,7 @@
    "agent_status": "nieuw",
    "agent_date": "2026-12-05",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "koninginnelaan50",
@@ -1636,7 +1636,7 @@
    "agent_status": "nieuw",
    "agent_date": "2026-12-04",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "lankforst1214",
@@ -1654,7 +1654,7 @@
    "agent_status": "te koop",
    "agent_date": "2026-11-28",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "wedesteinbroek2013",
@@ -1672,7 +1672,7 @@
    "agent_status": "te koop",
    "agent_date": "2026-11-25",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "wasbeerstraat6",
@@ -1690,7 +1690,7 @@
    "agent_status": "te koop",
    "agent_date": "2026-11-21",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "monseigneurnolensstraat4",
@@ -1708,7 +1708,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "couwenbergstraat78",
@@ -1726,7 +1726,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "meijhorst5014",
@@ -1744,7 +1744,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "ruisdaelstraat23",
@@ -1762,7 +1762,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "muldersweg99",
@@ -1780,7 +1780,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "muldersweg87",
@@ -1798,7 +1798,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "assumburgstraat3",
@@ -1816,7 +1816,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "treubstraat70",
@@ -1834,7 +1834,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "kanaalstraat26",
@@ -1852,7 +1852,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "tolhuis7612",
@@ -1870,7 +1870,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "roerstraat7",
@@ -1888,7 +1888,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "einsteinstraat70",
@@ -1906,7 +1906,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "hatertseveldweg290",
@@ -1924,7 +1924,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "ijsselstraat13",
@@ -1942,7 +1942,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "degenestetlaan30a79",
@@ -1960,7 +1960,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-12-10T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "vanpeltlaan73",
@@ -1978,7 +1978,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-12-08T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "sergegainsbourgstraat8",
@@ -1996,7 +1996,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-12-03T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "joulestraat62",
@@ -2014,7 +2014,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-12-01T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "degenestetlaan30a63",
@@ -2032,7 +2032,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-11-18T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "degenestetlaan30a170",
@@ -2050,7 +2050,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-11-18T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "doddendaal105",
@@ -2068,7 +2068,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-11-06T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "eugeneluckerstraat12",
@@ -2086,7 +2086,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-21T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "dalmarasweg125",
@@ -2104,7 +2104,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-19T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "bijleveldsingel36",
@@ -2122,7 +2122,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-19T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "degenestetlaan30a57",
@@ -2140,7 +2140,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-16T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "spijkerhofplein118",
@@ -2158,7 +2158,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-14T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "franshalsstraat12",
@@ -2176,7 +2176,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-02T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "delistraat45",
@@ -2194,7 +2194,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-21T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "eleonoraweg3a",
@@ -2212,7 +2212,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-01T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "hertogvanberryplein40",
@@ -2230,7 +2230,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-08-28T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "waaldijk42430",
@@ -2248,7 +2248,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-03-06T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "sintannastraat640",
@@ -2266,7 +2266,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-05-07T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "adrianaweg2",
@@ -2284,7 +2284,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2025-05-24T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "einsteinstraat113",
@@ -2302,7 +2302,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "leuvensbroek1683",
@@ -2320,7 +2320,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "hillekensacker1604",
@@ -2338,7 +2338,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "gruitberg37",
@@ -2356,7 +2356,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "zwanenveld1520",
@@ -2374,7 +2374,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "molenweg143",
@@ -2392,7 +2392,7 @@
    "agent_status": "verkocht onder voorbehoud",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "marialaan4",
@@ -2410,7 +2410,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "burggraafstraat3",
@@ -2428,7 +2428,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "vanderkempstraat17",
@@ -2446,7 +2446,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "cimbaalstraat36",
@@ -2464,7 +2464,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "arksteestraat14",
@@ -2482,7 +2482,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "ruisdaelstraat6",
@@ -2500,7 +2500,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "bergendalseweg65",
@@ -2518,7 +2518,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "antiloopstraat39",
@@ -2536,7 +2536,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "ambachtsweg13g85",
@@ -2554,7 +2554,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "sumatraplein86",
@@ -2572,7 +2572,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "kanunnikvanosstraat53",
@@ -2590,7 +2590,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "plein194489",
@@ -2608,7 +2608,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "vantrieststraat14",
@@ -2626,7 +2626,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "aldenhof4029",
@@ -2644,7 +2644,7 @@
    "agent_status": "nieuw",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "weezenhof2111",
@@ -2662,7 +2662,7 @@
    "agent_status": "nieuw",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "wilhelminasingel7",
@@ -2680,7 +2680,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "sintagnetenweg201",
@@ -2698,7 +2698,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "koninginnelaan48a",
@@ -2716,7 +2716,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "koninginnelaan48",
@@ -2734,7 +2734,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "nonnenstraat7",
@@ -2752,7 +2752,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "molukkenstraat122",
@@ -2770,7 +2770,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "zellersacker1209",
@@ -2788,7 +2788,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "kleinmarienburg8",
@@ -2806,7 +2806,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "jandewittstraat4",
@@ -2824,7 +2824,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "scheidemakershof39f",
@@ -2842,7 +2842,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "paterleijdekkersstraat88",
@@ -2860,7 +2860,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "okapistraat35",
@@ -2878,7 +2878,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "fretstraat11c",
@@ -2896,7 +2896,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "weezenhof6335",
@@ -2914,7 +2914,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "waalkade31",
@@ -2932,7 +2932,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "tolhuis7428",
@@ -2950,7 +2950,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "fenikshof17",
@@ -2968,7 +2968,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "groesbeekseweg188",
@@ -2986,7 +2986,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "voorstadslaan139",
@@ -3004,7 +3004,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "vondelstraat40a",
@@ -3022,7 +3022,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "molukkenstraat188",
@@ -3040,7 +3040,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "pieterpostplein6",
@@ -3058,7 +3058,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "janvangalenstraat73",
@@ -3076,7 +3076,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "broerweg78",
@@ -3094,7 +3094,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "rodekruislaan77",
@@ -3112,7 +3112,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "hendrikhof14a",
@@ -3130,7 +3130,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "groesbeekseweg188b",
@@ -3148,7 +3148,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "groesbeekseweg188c",
@@ -3166,7 +3166,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "groesbeekseweg188a",
@@ -3184,7 +3184,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   },
   {
    "address_key": "batavierenweg50",
@@ -3202,7 +3202,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-10T18:12:38Z"
+   "last_seen_agent": "2026-12-10T18:15:20Z"
   }
  ]
 }
