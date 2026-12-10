@@ -8,6 +8,7 @@
             Needs secrets FUNDA_IMAP_USER and FUNDA_IMAP_PASSWORD (a Gmail app password).
 """
 import email
+import email.header
 import email.utils
 import hashlib
 import imaplib
@@ -85,8 +86,8 @@ def email_alerts(since_utc, seen_ids):
     pw = os.environ.get("FUNDA_IMAP_PASSWORD", "").replace(" ", "").strip()
     host = os.environ.get("FUNDA_IMAP_HOST", "imap.gmail.com").strip() or "imap.gmail.com"
     if not user or not pw:
-        return [], 0, "not connected"
-    out, n = [], 0
+        return [], 0, "not connected", []
+    out, n, empty = [], 0, []
     m = imaplib.IMAP4_SSL(host)
     try:
         m.login(user, pw)
@@ -121,7 +122,11 @@ def email_alerts(since_utc, seen_ids):
                             part.get_content_charset() or "utf-8", "replace") + "\n"
                     except Exception:
                         pass
-            for f in _links(body):
+            found = _links(body)
+            if not found:  # welcome mail, or a format this reader does not know yet
+                subj = str(email.header.make_header(email.header.decode_header(parsed.get("Subject") or "")))
+                empty.append(clean(subj)[:60])
+            for f in found:
                 f["time"] = when.isoformat(timespec="seconds").replace("+00:00", "Z")
                 f["price_text"] = _price_near(body, f["address"])
                 out.append(f)
@@ -130,7 +135,7 @@ def email_alerts(since_utc, seen_ids):
             m.logout()
         except Exception:
             pass
-    return out, n, "ok"
+    return out, n, "ok", empty
 
 
 def _price_near(body, address):

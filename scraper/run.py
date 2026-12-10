@@ -181,7 +181,9 @@ def main():
            "listings_total": 0, "listings_nijmegen_koop": 0, "new_houses": 0, "seconds": 0, "error": ""}
     try:
         seen = set(state.get("funda_email_ids", []))
-        got, n_mails, status = funda.email_alerts(started, seen)
+        got, n_mails, status, empty = funda.email_alerts(started, seen)
+        if empty:
+            row["error"] = "emails without houses: " + " | ".join(empty)
         state["funda_email_ids"] = sorted(seen)
         row["status"], row["pages"], row["listings_total"] = status, n_mails, len(got)
         for g in got:
