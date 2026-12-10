@@ -36,6 +36,9 @@ def fetch(url, want_json=False):
         time.sleep(wait)
     try:
         r = _session.get(url, timeout=30)
+    except (requests.ConnectionError, requests.Timeout):
+        time.sleep(10)  # short network hiccup: try once more
+        r = _session.get(url, timeout=30)
     finally:
         _last[0] = time.time()
     if r.status_code == 404:
