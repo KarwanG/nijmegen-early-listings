@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nijmegen: agent sites vs Funda (live test)</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --ink: #16202b; --muted: #5d6b7a; --line: #e3e7ec;
+    --good: #0f7b4a; --good-bg: #e3f5ec; --bad: #b42318; --bad-bg: #fdecea;
+    --mid: #8a5a00; --mid-bg: #fff4dc; --info: #1f5fbf; --info-bg: #e8f0fc; --grey-bg: #eef1f4;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background: var(--bg); color: var(--ink); }
+  main { max-width: 980px; margin: 0 auto; padding: 18px 14px 60px; }
+  h1 { font-size: 22px; margin: 4px 0 2px; }
+  h2 { font-size: 17px; margin: 28px 0 10px; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .banner { margin: 14px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--mid-bg);
+            color: var(--mid); font-size: 14px; }
+  .banner.err { background: var(--bad-bg); color: var(--bad); }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; margin-top: 16px; }
+  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+  .tile .n { font-size: 28px; font-weight: 700; line-height: 1.1; }
+  .tile .l { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
+  .tile.small .n { font-size: 18px; padding-top: 6px; }
+  .tile.good .n { color: var(--good); } .tile.bad .n { color: var(--bad); } .tile.mid .n { color: var(--mid); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .chip { border: 1px solid var(--line); background: var(--card); border-radius: 99px; padding: 5px 11px;
+          font-size: 13px; cursor: pointer; color: var(--ink); }
+  .chip.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .feed { display: grid; gap: 8px; }
+  .row { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px;
+         display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; }
+  .addr { font-weight: 650; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .price { font-weight: 650; text-align: right; white-space: nowrap; }
+  .links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; }
+  .links a { color: var(--info); text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  .badge { display: inline-block; border-radius: 6px; padding: 2px 8px; font-size: 12.5px; font-weight: 600; }
+  .b-good { background: var(--good-bg); color: var(--good); }
+  .b-bad { background: var(--bad-bg); color: var(--bad); }
+  .b-mid { background: var(--mid-bg); color: var(--mid); }
+  .b-info { background: var(--info-bg); color: var(--info); }
+  .b-grey { background: var(--grey-bg); color: var(--muted); }
+  .times { grid-column: 1 / -1; font-size: 12.5px; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line);
+          border-radius: 12px; overflow: hidden; font-size: 14px; }
+  th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { font-size: 12px; color: var(--muted); font-weight: 600; background: #fafbfc; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: 0; }
+  .wrap { overflow-x: auto; }
+  .empty { padding: 18px; text-align: center; color: var(--muted); background: var(--card);
+           border: 1px dashed var(--line); border-radius: 12px; }
+  .ok { color: var(--good); } .warn { color: var(--mid); } .err { color: var(--bad); }
+  footer { margin-top: 30px; color: var(--muted); font-size: 12.5px; }
+  footer p { margin: 6px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Nijmegen: do houses appear on agent sites before Funda?</h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div id="banners"></div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <h2>Live feed <span class="sub">(newest first)</span></h2>
+  <div class="chips" id="chips"></div>
+  <div class="feed" id="feed"></div>
+
+  <h2>Per agent</h2>
+  <div class="wrap"><table id="agents"></table></div>
+
+  <h2>Source check <span class="sub">(is a site broken or blocking us?)</span></h2>
+  <div class="wrap"><table id="health"></table></div>
+
+  <footer>
+    <p><b>How it works.</b> Every hour a script checks the listing pages of 10 Nijmegen estate agents
+      and Funda (Nijmegen incl. Lent and Oosterhout, koop only). It stores only address, price and links.
+      Houses already listed when the test started are left out. "First seen" is the hourly check that
+      first found the house, so times are accurate to about one hour.</p>
+    <p><b>Status.</b> "Agent first" and "Funda first" need at least 1 hour difference; less than that is "Same hour".
+      "Only on agent site" means not on Funda (yet); after 7 days it counts as "not on Funda after 7 days".</p>
+    <p>Data: <a href="data/houses.csv">houses.csv</a> · <a href="data/houses.json">houses.json</a> ·
+      <a href="data/runs.csv">runs log</a>. Page refreshes itself every 5 minutes.</p>
+  </footer>
+</main>
+
+<script>
+const H = 3600e3;
+let HOUSES = [], META = {}, RUNS = [], FILTER = "all";
+
+const fmt = (iso, tz) => iso ? new Intl.DateTimeFormat("en-GB", {
+  timeZone: tz, day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false
+}).format(new Date(iso)) : "–";
+const both = iso => iso ? `${fmt(iso, "Europe/Amsterdam")} NL · ${fmt(iso, "Asia/Kuala_Lumpur")} MY` : "–";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const euro = p => p ? "€ " + p.toLocaleString("nl-NL") : "";
+const median = a => { if (!a.length) return null; const s = [...a].sort((x, y) => x - y), m = s.length >> 1;
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const hrs = h => h == null ? "–" : (Math.abs(h) >= 48 ? (h / 24).toFixed(1) + " d" : h.toFixed(1) + " h");
+const safeUrl = u => /^https:\/\//.test(u || "") ? u : "";
+
+function classify(h) {
+  if (!h.first_seen_agent) return {k: "other", t: "On Funda (other agent)", c: "b-grey"};
+  if (h.first_seen_funda) {
+    const d = h.hours_earlier;
+    if (d >= 1) return {k: "agent", t: `Agent first, +${hrs(d)}`, c: "b-good"};
+    if (d <= -1) return {k: "funda", t: `Funda first (${hrs(-d)} earlier)`, c: "b-bad"};
+    return {k: "same", t: "Same hour", c: "b-mid"};
+  }
+  const age = (Date.now() - new Date(h.first_seen_agent)) / H;
+  if (age >= 24 * 7) return {k: "only", t: "Not on Funda after 7 days", c: "b-info", age};
+  return {k: "only", t: `Only on agent site (${hrs(age)})`, c: "b-info", age};
+}
+
+function render() {
+  const now = Date.now();
+  const started = META.started_utc, ends = META.ends_utc;
+  const day = started ? Math.min(14, Math.floor((now - new Date(started)) / (24 * H)) + 1) : 0;
+  const emailStatus = (META.funda || {}).email_status || "not connected";
+  const webStatus = (META.funda || {}).web_status || "–";
+  const fundaOn = emailStatus === "ok" || webStatus === "ok";
+  document.getElementById("sub").innerHTML =
+    `${META.finished ? "Test finished" : `Day ${day} of 14`} · started ${both(started)} · ends ${both(ends)}`;
+
+  const b = [];
+  if (!fundaOn) b.push(`<div class="banner"><b>Funda clock not connected yet.</b> Funda blocks automated checks with a CAPTCHA,
+    so Funda times come from Funda's own alert emails. Until those are set up, houses can only show "Only on agent site".</div>`);
+  const lastRun = META.last_run_utc ? (now - new Date(META.last_run_utc)) / H : 99;
+  if (!META.finished && lastRun > 2.5) b.push(`<div class="banner err"><b>No check for ${hrs(lastRun)}.</b> The hourly job may have stopped.</div>`);
+  document.getElementById("banners").innerHTML = b.join("");
+
+  const fresh = HOUSES.filter(h => !h.existing);
+  const tracked = fresh.filter(h => h.first_seen_agent);
+  const cls = tracked.map(h => ({h, c: classify(h)}));
+  const n = k => cls.filter(x => x.c.k === k).length;
+  const matched = tracked.filter(h => h.first_seen_funda && h.hours_earlier != null);
+  const agentFirst = matched.filter(h => h.hours_earlier >= 1).map(h => h.hours_earlier);
+  const medAll = median(matched.map(h => h.hours_earlier));
+  const medFirst = median(agentFirst);
+  const seven = cls.filter(x => x.c.k === "only" && x.c.age >= 24 * 7).length;
+  const other = fresh.filter(h => !h.first_seen_agent).length;
+  const tiles = [
+    ["", tracked.length, "new houses found (10 agents)"],
+    ["good", n("agent"), "on an agent site first"],
+    ["bad", n("funda"), "on Funda first"],
+    ["mid", n("same"), "same hour on both"],
+    ["", n("only"), `still only on agent site${seven ? ` (${seven} for 7+ days)` : ""}`],
+    ["good", hrs(medFirst), `median hours earlier (when agent first)${medAll != null ? ` · all: ${hrs(medAll)}` : ""}`],
+    ["", other, "new on Funda from other agents"],
+    ["small", fmt(META.last_run_utc, "Europe/Amsterdam"), `last check (NL) · ${fmt(META.last_run_utc, "Asia/Kuala_Lumpur")} MY`],
+  ];
+  document.getElementById("tiles").innerHTML = tiles.map(([c, v, l]) =>
+    `<div class="tile ${c}"><div class="n">${esc(v)}</div><div class="l">${esc(l)}</div></div>`).join("");
+
+  const chips = [["all", "All"], ["agent", "Agent first"], ["same", "Same hour"], ["funda", "Funda first"],
+                 ["only", "Only on agent site"], ["other", "Other agents"]];
+  document.getElementById("chips").innerHTML = chips.map(([k, t]) =>
+    `<button class="chip ${FILTER === k ? "on" : ""}" data-k="${k}">${t}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(el => el.onclick = () => { FILTER = el.dataset.k; render(); });
+
+  const rows = fresh.map(h => ({h, c: classify(h)})).filter(x => FILTER === "all" || x.c.k === FILTER)
+    .sort((a, b) => (b.h.first_seen_agent || b.h.first_seen_funda || "").localeCompare(a.h.first_seen_agent || a.h.first_seen_funda || ""));
+  document.getElementById("feed").innerHTML = rows.length ? rows.map(({h, c}) => {
+    const au = safeUrl(h.agent_url), fu = safeUrl(h.funda_url);
+    return `<div class="row">
+      <div><div class="addr">${esc(h.address)}</div>
+        <div class="meta">${esc(h.city)}${h.postcode ? " · " + esc(h.postcode) : ""} · ${esc(h.agent || "other agent")}</div></div>
+      <div class="price">${euro(h.price)}<div><span class="badge ${c.c}">${esc(c.t)}</span></div></div>
+      <div class="times">${h.first_seen_agent ? `Agent site: ${both(h.first_seen_agent)}` : ""}${h.first_seen_agent && h.first_seen_funda ? "<br>" : ""}${h.first_seen_funda ? `Funda: ${both(h.first_seen_funda)}` : ""}</div>
+      <div class="links">${au ? `<a href="${esc(au)}" target="_blank" rel="noopener">Agent page ↗</a>` : ""}${fu ? `<a href="${esc(fu)}" target="_blank" rel="noopener">Funda page ↗</a>` : ""}</div>
+    </div>`;
+  }).join("") : `<div class="empty">${fresh.length ? "Nothing in this filter yet." : "No new houses yet. Everything listed at the start is left out; new houses appear here after the next checks."}</div>`;
+
+  const agents = (META.agents || []).map(a => a.name);
+  const ar = agents.map(name => {
+    const hs = tracked.filter(h => h.agent === name);
+    const m = hs.filter(h => h.first_seen_funda);
+    const first = m.filter(h => h.hours_earlier >= 1);
+    const before = hs.filter(h => !h.first_seen_funda || h.hours_earlier >= 1).length;
+    return {name, n: hs.length, before, share: hs.length ? Math.round(100 * before / hs.length) : null,
+            med: median(first.map(h => h.hours_earlier)), only: hs.filter(h => !h.first_seen_funda).length};
+  }).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
+  document.getElementById("agents").innerHTML =
+    `<tr><th>Agent</th><th class="num">New houses</th><th class="num">Before Funda</th><th class="num">Median hours earlier</th><th class="num">Still only on agent site</th></tr>` +
+    ar.map(a => `<tr><td>${esc(a.name)}</td><td class="num">${a.n}</td>
+      <td class="num">${a.share == null ? "–" : `${a.share}% (${a.before})`}</td>
+      <td class="num">${hrs(a.med)}</td><td class="num">${a.only}</td></tr>`).join("");
+
+  const last = RUNS[RUNS.length - 1], recent = RUNS.slice(-24);
+  const srcs = last ? Object.keys(last.s) : [];
+  document.getElementById("health").innerHTML =
+    `<tr><th>Source</th><th>Last check</th><th class="num">Listings on page</th><th class="num">Nijmegen koop</th><th class="num">Range last 24 checks</th><th class="num">Fails (24)</th></tr>` +
+    (srcs.length ? srcs.map(s => {
+      const [st, total, nij] = last.s[s];
+      const vals = recent.map(r => r.s[s]).filter(Boolean);
+      const okv = vals.filter(v => v[0] === "ok").map(v => v[1]);
+      const fails = vals.filter(v => v[0] !== "ok").length;
+      const klass = st === "ok" ? (total ? "ok" : "warn") : (st === "not connected" ? "warn" : "err");
+      return `<tr><td>${esc(s)}</td><td class="${klass}">${esc(st)}</td><td class="num">${total}</td><td class="num">${nij}</td>
+        <td class="num">${okv.length ? Math.min(...okv) + "–" + Math.max(...okv) : "–"}</td><td class="num">${fails}</td></tr>`;
+    }).join("") : `<tr><td colspan="6">No runs yet.</td></tr>`);
+}
+
+async function load() {
+  try {
+    const bust = "?t=" + Date.now();
+    const [hj, rj] = await Promise.all([fetch("data/houses.json" + bust).then(r => r.json()),
+                                        fetch("data/runs.json" + bust).then(r => r.json()).catch(() => [])]);
+    HOUSES = hj.houses || []; META = hj.meta || {}; RUNS = rj || [];
+    render();
+  } catch (e) {
+    document.getElementById("sub").textContent = "Could not load data yet (" + e.message + ").";
+  }
+}
+load();
+setInterval(load, 5 * 60e3);
+</script>
+</body>
+</html>
