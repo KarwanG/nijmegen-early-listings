@@ -1,6 +1,6 @@
 # Nijmegen: do houses appear on agent sites before Funda?
 
-A 14-day test. Every hour a GitHub Action checks the "aanbod" pages of 10 Nijmegen estate agents
+A 14-day test. Every 6 hours a GitHub Action checks the "aanbod" pages of 10 Nijmegen estate agents
 (koop only, Nijmegen incl. Lent and Oosterhout) and records when each new house is first seen.
 It compares that with when the same house appears on Funda.
 
@@ -48,7 +48,7 @@ Only emails received after the test started are used; only a hash of each email 
 
 ## Sure or too close to call
 
-Funda's email alerts come about once a day and the agent sites are checked once an hour, so each
+Funda's email alerts come about once a day and the agent sites are checked every 6 hours, so each
 "first seen" time is really a window:
 
 - agent site: between the previous good check of that site (`agent_prev_check`) and `first_seen_agent`
