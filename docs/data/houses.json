@@ -47,13 +47,151 @@
   "funda": {
    "web_status": "blocked (captcha)",
    "email_status": "ok",
-   "emails_read": 1,
-   "last_email_utc": null
+   "emails_read": 2,
+   "last_email_utc": "2026-12-11T03:54:11Z"
   },
-  "last_run_utc": "2026-12-11T01:23:41Z",
-  "runs": 6
+  "last_run_utc": "2026-12-11T22:42:44Z",
+  "runs": 7
  },
  "houses": [
+  {
+   "address_key": "sumatrastraat3",
+   "address": "Sumatrastraat 3",
+   "city": "Nijmegen",
+   "postcode": "6524KJ",
+   "agent": "Rob Disbergen",
+   "price": 650000,
+   "first_seen_agent": "2026-12-11T22:42:44Z",
+   "first_seen_funda": null,
+   "hours_earlier": null,
+   "agent_url": "https://robdisbergen.nl/aanbod/sumatrastraat-3",
+   "funda_url": "",
+   "existing": false,
+   "agent_status": "nieuw",
+   "agent_date": "2026-12-12",
+   "funda_via": "",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
+   "agent_prev_check": "2026-12-11T01:23:41Z",
+   "funda_window_start": null,
+   "verdict": "only_agent",
+   "hours_earlier_min": null,
+   "hours_earlier_max": null
+  },
+  {
+   "address_key": "groenestraat128",
+   "address": "Groenestraat 128",
+   "city": "Nijmegen",
+   "postcode": "6531HV",
+   "agent": "Rob Disbergen",
+   "price": 600000,
+   "first_seen_agent": "2026-12-11T22:42:44Z",
+   "first_seen_funda": null,
+   "hours_earlier": null,
+   "agent_url": "https://robdisbergen.nl/aanbod/groenestraat-128",
+   "funda_url": "",
+   "existing": false,
+   "agent_status": "nieuw",
+   "agent_date": "2026-12-12",
+   "funda_via": "",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
+   "agent_prev_check": "2026-12-11T01:23:41Z",
+   "funda_window_start": null,
+   "verdict": "only_agent",
+   "hours_earlier_min": null,
+   "hours_earlier_max": null
+  },
+  {
+   "address_key": "adrianaweg6",
+   "address": "Adrianaweg 6",
+   "city": "Nijmegen",
+   "postcode": "6523MV",
+   "agent": "ST Makelaars",
+   "price": 1725000,
+   "first_seen_agent": "2026-12-11T22:42:44Z",
+   "first_seen_funda": null,
+   "hours_earlier": null,
+   "agent_url": "https://stmakelaars.nl/wonen/aanbod/adrianaweg-6-nijmegen-nn105770",
+   "funda_url": "",
+   "existing": false,
+   "agent_status": "in verkoop genomen",
+   "agent_date": "2026-12-11T06:00:00",
+   "funda_via": "",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
+   "agent_prev_check": "2026-12-11T01:23:41Z",
+   "funda_window_start": null,
+   "verdict": "only_agent",
+   "hours_earlier_min": null,
+   "hours_earlier_max": null
+  },
+  {
+   "address_key": "achterdeoudegracht8",
+   "address": "Achter de Oude Gracht 8",
+   "city": "Nijmegen",
+   "postcode": "",
+   "agent": "Soeteman",
+   "price": 355000,
+   "first_seen_agent": "2026-12-11T22:42:44Z",
+   "first_seen_funda": null,
+   "hours_earlier": null,
+   "agent_url": "https://soeteman.nl/woningaanbod/koop/nijmegen/achter-de-oude-gracht-8/",
+   "funda_url": "",
+   "existing": false,
+   "agent_status": "beschikbaar",
+   "agent_date": "",
+   "funda_via": "",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
+   "agent_prev_check": "2026-12-11T01:23:41Z",
+   "funda_window_start": null,
+   "verdict": "only_agent",
+   "hours_earlier_min": null,
+   "hours_earlier_max": null
+  },
+  {
+   "address_key": "vanheemskerckstraat37",
+   "address": "Van Heemskerckstraat 37",
+   "city": "Nijmegen",
+   "postcode": "",
+   "agent": "",
+   "price": 289000,
+   "first_seen_agent": null,
+   "first_seen_funda": "2026-12-11T03:54:11Z",
+   "hours_earlier": null,
+   "agent_url": "",
+   "funda_url": "https://www.funda.nl/detail/koop/nijmegen/huis-van-heemskerckstraat-37/44604620/",
+   "existing": false,
+   "agent_status": "",
+   "agent_date": "",
+   "funda_via": "email",
+   "last_seen_agent": null,
+   "agent_prev_check": null,
+   "funda_window_start": "2026-12-10T03:54:11Z",
+   "verdict": "other_agent",
+   "hours_earlier_min": null,
+   "hours_earlier_max": null
+  },
+  {
+   "address_key": "professorvanderveldenstraat15",
+   "address": "Professor Van Der Veldenstraat 15",
+   "city": "Nijmegen",
+   "postcode": "",
+   "agent": "",
+   "price": 395000,
+   "first_seen_agent": null,
+   "first_seen_funda": "2026-12-11T03:54:11Z",
+   "hours_earlier": null,
+   "agent_url": "",
+   "funda_url": "https://www.funda.nl/detail/koop/nijmegen/appartement-professor-van-der-veldenstraat-15/44603417/",
+   "existing": false,
+   "agent_status": "",
+   "agent_date": "",
+   "funda_via": "email",
+   "last_seen_agent": null,
+   "agent_prev_check": null,
+   "funda_window_start": "2026-12-10T03:54:11Z",
+   "verdict": "other_agent",
+   "hours_earlier_min": null,
+   "hours_earlier_max": null
+  },
   {
    "address_key": "sintjacobslaan543",
    "address": "St. Jacobslaan 543",
@@ -70,7 +208,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "agent_prev_check": "2026-12-10T18:32:05Z",
    "funda_window_start": null,
    "verdict": "only_agent",
@@ -93,7 +231,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -114,7 +252,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -135,7 +273,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -148,18 +286,19 @@
    "agent": "Hans Janssen",
    "price": 289000,
    "first_seen_agent": "2026-12-10T17:47:36Z",
-   "first_seen_funda": null,
-   "hours_earlier": null,
+   "first_seen_funda": "2026-12-11T03:54:11Z",
+   "hours_earlier": 10.1,
    "agent_url": "https://www.hansjanssen.nl/wonen/object/gerard-noodtstraat-129a-13-nijmegen/",
-   "funda_url": "",
+   "funda_url": "https://www.funda.nl/detail/koop/nijmegen/appartement-gerard-noodtstraat-129-a13/44604478/",
    "existing": true,
    "agent_status": "nieuw!",
    "agent_date": "",
-   "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
-   "hours_earlier_min": null,
-   "hours_earlier_max": null,
-   "verdict": "only_agent"
+   "funda_via": "email",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
+   "hours_earlier_min": -13.9,
+   "hours_earlier_max": 11.1,
+   "verdict": "unclear",
+   "funda_window_start": "2026-12-10T03:54:11Z"
   },
   {
    "address_key": "moormannstraat168",
@@ -177,7 +316,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -198,7 +337,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -219,7 +358,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -240,7 +379,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -261,7 +400,7 @@
    "agent_status": "nieuw!",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -282,7 +421,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -303,7 +442,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -324,7 +463,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -345,7 +484,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -366,7 +505,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -387,7 +526,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -408,7 +547,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -429,7 +568,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -450,7 +589,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -471,7 +610,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -492,7 +631,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -513,7 +652,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -534,7 +673,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -555,7 +694,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -576,7 +715,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -597,7 +736,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -618,7 +757,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -639,7 +778,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -660,7 +799,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -681,7 +820,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -702,7 +841,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -723,7 +862,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -744,7 +883,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -765,7 +904,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -786,7 +925,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -807,7 +946,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -828,7 +967,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -849,7 +988,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -870,7 +1009,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -891,7 +1030,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -912,7 +1051,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -933,7 +1072,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -954,7 +1093,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -975,7 +1114,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -993,10 +1132,10 @@
    "agent_url": "https://www.hansjanssen.nl/wonen/object/meijhorst-3356-nijmegen/",
    "funda_url": "",
    "existing": true,
-   "agent_status": "",
+   "agent_status": "verkocht",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1017,7 +1156,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1038,7 +1177,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1059,7 +1198,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1080,7 +1219,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1101,7 +1240,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1122,7 +1261,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1143,7 +1282,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1164,7 +1303,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1185,7 +1324,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1206,7 +1345,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1227,7 +1366,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1248,7 +1387,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1269,7 +1408,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1290,7 +1429,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1311,7 +1450,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1332,7 +1471,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1353,7 +1492,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1374,7 +1513,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1395,7 +1534,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1416,7 +1555,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1437,7 +1576,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1458,7 +1597,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1479,7 +1618,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1500,7 +1639,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1521,7 +1660,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1539,10 +1678,10 @@
    "agent_url": "https://www.kolmeijernijmegen.nl/aanbod/jonagoldstraat-63/",
    "funda_url": "",
    "existing": true,
-   "agent_status": "",
+   "agent_status": "onder bod",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1563,7 +1702,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1584,7 +1723,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1605,7 +1744,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1626,7 +1765,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1644,10 +1783,10 @@
    "agent_url": "https://www.kolmeijernijmegen.nl/aanbod/de-kluijskamp-1029/",
    "funda_url": "",
    "existing": true,
-   "agent_status": "",
+   "agent_status": "onder bod",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1668,7 +1807,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1689,7 +1828,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1710,7 +1849,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1731,7 +1870,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1752,7 +1891,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1773,7 +1912,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1794,7 +1933,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1815,7 +1954,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1836,7 +1975,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1857,7 +1996,7 @@
    "agent_status": "",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1878,7 +2017,7 @@
    "agent_status": "nieuw",
    "agent_date": "2026-12-05",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1899,7 +2038,7 @@
    "agent_status": "nieuw",
    "agent_date": "2026-12-05",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1920,7 +2059,7 @@
    "agent_status": "te koop",
    "agent_date": "2026-12-04",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -1941,7 +2080,7 @@
    "agent_status": "te koop",
    "agent_date": "2026-11-28",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2004,7 +2143,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2025,7 +2164,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2046,7 +2185,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2067,7 +2206,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2088,7 +2227,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2109,7 +2248,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2130,7 +2269,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2151,7 +2290,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2172,7 +2311,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2193,7 +2332,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2214,7 +2353,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2235,7 +2374,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2256,7 +2395,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2277,7 +2416,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2298,7 +2437,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-12-10T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2319,7 +2458,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-12-08T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2340,7 +2479,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-12-03T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2361,7 +2500,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-12-01T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2382,7 +2521,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-11-18T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2403,7 +2542,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-11-18T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2424,7 +2563,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-11-06T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2445,7 +2584,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-21T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2466,7 +2605,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-19T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2487,7 +2626,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-19T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2508,7 +2647,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-16T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2529,7 +2668,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-14T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2550,7 +2689,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-02T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2592,7 +2731,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-10-01T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2613,7 +2752,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-08-28T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2634,7 +2773,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-03-06T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2655,7 +2794,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2026-05-07T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2676,7 +2815,7 @@
    "agent_status": "in verkoop genomen",
    "agent_date": "2025-05-24T06:00:00",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2694,10 +2833,10 @@
    "agent_url": "https://wonenmetrutger.nl/woningaanbod/koop/nijmegen/einsteinstraat-113/",
    "funda_url": "",
    "existing": true,
-   "agent_status": "beschikbaar",
+   "agent_status": "verkocht",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2718,7 +2857,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2739,7 +2878,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2760,7 +2899,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2781,7 +2920,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2802,7 +2941,7 @@
    "agent_status": "verkocht onder voorbehoud",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2823,7 +2962,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2844,7 +2983,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2865,7 +3004,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2886,7 +3025,7 @@
    "agent_status": "onder bod",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2907,7 +3046,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2928,7 +3067,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2949,7 +3088,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2970,7 +3109,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -2991,7 +3130,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3012,7 +3151,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3033,7 +3172,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3054,7 +3193,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3075,7 +3214,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3096,7 +3235,7 @@
    "agent_status": "nieuw",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3117,7 +3256,7 @@
    "agent_status": "nieuw",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3138,7 +3277,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3159,7 +3298,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3180,7 +3319,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3201,7 +3340,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3222,7 +3361,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3243,7 +3382,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3264,7 +3403,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3285,7 +3424,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3306,7 +3445,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3327,7 +3466,7 @@
    "agent_status": "te koop",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3348,7 +3487,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3369,7 +3508,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3390,7 +3529,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3411,7 +3550,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3432,7 +3571,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3453,7 +3592,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3474,7 +3613,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3495,7 +3634,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3516,7 +3655,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3537,7 +3676,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3558,7 +3697,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3579,7 +3718,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3600,7 +3739,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3621,7 +3760,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3642,7 +3781,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3663,7 +3802,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3684,7 +3823,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3705,7 +3844,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3726,7 +3865,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
@@ -3747,7 +3886,7 @@
    "agent_status": "beschikbaar",
    "agent_date": "",
    "funda_via": "",
-   "last_seen_agent": "2026-12-11T01:23:41Z",
+   "last_seen_agent": "2026-12-11T22:42:44Z",
    "hours_earlier_min": null,
    "hours_earlier_max": null,
    "verdict": "only_agent"
