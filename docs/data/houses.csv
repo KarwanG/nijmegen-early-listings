@@ -1,4 +1,5 @@
 address_key,address,agent,price,first_seen_agent,first_seen_funda,hours_earlier,agent_url,funda_url,existing,postcode,city,agent_status,agent_date,funda_via,verdict,hours_earlier_min,hours_earlier_max,agent_prev_check,funda_window_start
+sintjacobslaan543,St. Jacobslaan 543,Hestia,544000,2026-12-11T01:23:41Z,,,https://hestia.nl/object/st-jacobslaan-543/,,False,,Nijmegen,beschikbaar,,,only_agent,,,2026-12-10T18:32:05Z,
 sintcanisiussingel8,St. Canisiussingel 8,Hans Janssen,375000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/st-canisiussingel-8-nijmegen/,,True,6511TH,Nijmegen,nieuw!,,,only_agent,,,,
 sintcanisiussingel6,St. Canisiussingel 6,Hans Janssen,375000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/st-canisiussingel-6-nijmegen/,,True,6511TH,Nijmegen,nieuw!,,,only_agent,,,,
 marienburgsestraat17,Mariënburgsestraat 17,Hans Janssen,375000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/marienburgsestraat-17-nijmegen/,,True,6511RL,Nijmegen,nieuw!,,,only_agent,,,,
@@ -86,7 +87,7 @@ cortvanderlindenstraat106,Cort van der Lindenstraat 106,InBeeld,500000,2026-12-1
 sintannastraat96,St. Annastraat 96,InBeeld,750000,2026-12-10T17:47:36Z,,,https://www.inbeeldmakelaardij.nl/woningaanbod/st-annastraat-96-nijmegen,,True,6524GJ,Nijmegen,,,,only_agent,,,,
 koolwitjeshof20,Koolwitjeshof 20,Rob Disbergen,325000,2026-12-10T17:47:36Z,,,https://robdisbergen.nl/aanbod/koolwitjeshof-20,,True,6533SH,Nijmegen,nieuw,2026-12-05,,only_agent,,,,
 aldenhof6165,Aldenhof 6165,Rob Disbergen,399000,2026-12-10T17:47:36Z,,,https://robdisbergen.nl/aanbod/aldenhof-6165,,True,6537DM,Nijmegen,nieuw,2026-12-05,,only_agent,,,,
-koninginnelaan50,Koninginnelaan 50,Rob Disbergen,500000,2026-12-10T17:47:36Z,,,https://robdisbergen.nl/aanbod/koninginnelaan-50,,True,6542ZT,Nijmegen,nieuw,2026-12-04,,only_agent,,,,
+koninginnelaan50,Koninginnelaan 50,Rob Disbergen,500000,2026-12-10T17:47:36Z,,,https://robdisbergen.nl/aanbod/koninginnelaan-50,,True,6542ZT,Nijmegen,te koop,2026-12-04,,only_agent,,,,
 lankforst1214,Lankforst 1214,Rob Disbergen,395000,2026-12-10T17:47:36Z,,,https://robdisbergen.nl/aanbod/lankforst-1214,,True,6538HM,Nijmegen,te koop,2026-11-28,,only_agent,,,,
 wedesteinbroek2013,Wedesteinbroek 2013,Rob Disbergen,475000,2026-12-10T17:47:36Z,,,https://robdisbergen.nl/aanbod/wedesteinbroek-2013,,True,6546RS,Nijmegen,te koop,2026-11-25,,only_agent,,,,
 wasbeerstraat6,Wasbeerstraat 6,Rob Disbergen,625000,2026-12-10T17:47:36Z,,,https://robdisbergen.nl/aanbod/wasbeerstraat-6,,True,6531MM,Nijmegen,te koop,2026-11-21,,only_agent,,,,
@@ -132,7 +133,7 @@ molenweg143,Molenweg 143,Wonen met Rutger,285000,2026-12-10T17:47:36Z,,,https://
 marialaan4,Marialaan 4,Wonen met Rutger,500000,2026-12-10T17:47:36Z,,,https://wonenmetrutger.nl/woningaanbod/koop/nijmegen/marialaan-4/,,True,6541RL,Nijmegen,beschikbaar,,,only_agent,,,,
 burggraafstraat3,Burggraafstraat 3,Hestia,1500000,2026-12-10T17:47:36Z,,,https://hestia.nl/object/burggraafstraat-3/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 vanderkempstraat17,Van der Kempstraat 17,Hestia,425000,2026-12-10T17:47:36Z,,,https://hestia.nl/object/van-der-kempstraat-17/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
-cimbaalstraat36,Cimbaalstraat 36,Hestia,387000,2026-12-10T17:47:36Z,,,https://hestia.nl/object/cimbaalstraat-36/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
+cimbaalstraat36,Cimbaalstraat 36,Hestia,387000,2026-12-10T17:47:36Z,,,https://hestia.nl/object/cimbaalstraat-36/,,True,,Nijmegen,onder bod,,,only_agent,,,,
 arksteestraat14,Arksteestraat 14,Hestia,369000,2026-12-10T17:47:36Z,,,https://hestia.nl/object/arksteestraat-14/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 ruisdaelstraat6,Ruisdaelstraat 6,Hestia,550000,2026-12-10T17:47:36Z,,,https://hestia.nl/object/ruisdaelstraat-6/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 bergendalseweg65,Berg en Dalseweg 65,Hestia,684000,2026-12-10T17:47:36Z,,,https://hestia.nl/object/berg-en-dalseweg-65/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
