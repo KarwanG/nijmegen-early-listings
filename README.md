@@ -60,6 +60,16 @@ Funda's email alerts come about once a day and the agent sites are checked every
 (too close to call). `hours_earlier_min` / `hours_earlier_max` give the agent's head start as a
 range (negative = Funda earlier). `hours_earlier` is the plain difference of the two first-seen times.
 
+## Schedule
+
+GitHub's own schedule (`0 */6 * * *` UTC in `hourly-check.yml`) turned out unreliable: it did not run
+at all for the first day, then only about 1 in 3 times and up to ~5 h late. So a Windows task on the
+owner's VPS, `NijmegenTracker-HourlyTrigger`, runs `scripts/vps-trigger.ps1` every hour (at :23 local
+time). It asks GitHub to start the check, skips when a run started in the last 40 minutes, and stops
+after 24 Dec 2026. It uses the gh login in Windows Credential Manager (no token in the repo) and logs to
+`C:\Users\Administrator\nijmegen-tracker-vps\trigger.log`. When the VPS is off, GitHub's own
+schedule is the fallback.
+
 ## Run by hand
 
 Actions tab → hourly-check → Run workflow. Locally: `pip install -r requirements.txt` then
