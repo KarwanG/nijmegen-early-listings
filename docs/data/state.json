@@ -13,21 +13,23 @@
  },
  "funda_email_ids": [
   "3af27cd78d338cb1",
-  "7b1d31f0b3f34981"
+  "7b1d31f0b3f34981",
+  "99a1c96f926edf42"
  ],
  "last_ok": {
-  "Hans Janssen": "2026-12-11T22:42:44Z",
-  "Kolmeijer": "2026-12-11T22:42:44Z",
-  "InBeeld": "2026-12-11T22:42:44Z",
-  "Rob Disbergen": "2026-12-11T22:42:44Z",
-  "Driessen": "2026-12-11T22:42:44Z",
-  "ST Makelaars": "2026-12-11T22:42:44Z",
-  "Wonen met Rutger": "2026-12-11T22:42:44Z",
-  "Hestia": "2026-12-11T22:42:44Z",
-  "Level2": "2026-12-11T22:42:44Z",
-  "Soeteman": "2026-12-11T22:42:44Z"
+  "Hans Janssen": "2026-12-12T13:06:41Z",
+  "Kolmeijer": "2026-12-12T13:06:41Z",
+  "InBeeld": "2026-12-12T13:06:41Z",
+  "Rob Disbergen": "2026-12-12T13:06:41Z",
+  "Driessen": "2026-12-12T13:06:41Z",
+  "ST Makelaars": "2026-12-12T13:06:41Z",
+  "Wonen met Rutger": "2026-12-12T13:06:41Z",
+  "Hestia": "2026-12-12T13:06:41Z",
+  "Level2": "2026-12-12T13:06:41Z",
+  "Soeteman": "2026-12-12T13:06:41Z"
  },
  "funda_alert_times": [
-  "2026-12-11T03:54:11Z"
+  "2026-12-11T03:54:11Z",
+  "2026-12-12T04:16:11Z"
  ]
 }
