@@ -1,4 +1,5 @@
 address_key,address,agent,price,first_seen_agent,first_seen_funda,hours_earlier,agent_url,funda_url,existing,postcode,city,agent_status,agent_date,funda_via,verdict,hours_earlier_min,hours_earlier_max,agent_prev_check,funda_window_start
+spijkerhofplein123,Spijkerhofplein 123,ST Makelaars,365000,2026-12-14T10:23:16Z,,,https://stmakelaars.nl/wonen/aanbod/spijkerhofplein-123-nijmegen-nn105746,,False,6538ST,Nijmegen,in verkoop genomen,2026-12-14T06:00:00,,only_agent,,,2026-12-14T09:23:16Z,
 semmelinkstraat55,Semmelinkstraat 55,,409000,,2026-12-12T04:16:11Z,,,https://www.funda.nl/detail/koop/nijmegen/appartement-semmelinkstraat-55/44615817/,False,,Nijmegen,,,email,other_agent,,,,2026-12-11T03:54:11Z
 weezenhof3301,Weezenhof 3301,,535000,,2026-12-12T04:16:11Z,,,https://www.funda.nl/detail/koop/nijmegen/huis-weezenhof-3301/44615680/,False,,Nijmegen,,,email,other_agent,,,,2026-12-11T03:54:11Z
 molenweg102,Molenweg 102,,295000,,2026-12-12T04:16:11Z,,,https://www.funda.nl/detail/koop/nijmegen/appartement-molenweg-102/44615103/,False,,Nijmegen,,,email,other_agent,,,,2026-12-11T03:54:11Z
