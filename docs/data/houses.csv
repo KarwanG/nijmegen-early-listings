@@ -1,4 +1,6 @@
 address_key,address,agent,price,first_seen_agent,first_seen_funda,hours_earlier,agent_url,funda_url,existing,postcode,city,agent_status,agent_date,funda_via,verdict,hours_earlier_min,hours_earlier_max,agent_prev_check,funda_window_start
+maxvelthuijshof1,Max Velthuijshof 1,Hans Janssen,595000,2026-12-14T16:23:32Z,,,https://www.hansjanssen.nl/wonen/object/max-velthuijshof-1-nijmegen/,,False,6515XE,Nijmegen,nieuw!,,,only_agent,,,2026-12-14T15:23:20Z,
+varenstraat37,Varenstraat 37,Kolmeijer,450000,2026-12-14T16:23:32Z,,,https://www.kolmeijernijmegen.nl/aanbod/varenstraat-37/,,False,,Nijmegen,,,,only_agent,,,2026-12-14T15:23:20Z,
 rodekruislaan122,Rode Kruislaan 122,Hans Janssen,515000,2026-12-14T15:23:20Z,,,https://www.hansjanssen.nl/wonen/object/rode-kruislaan-122-nijmegen/,,False,6525JP,Nijmegen,nieuw!,,,only_agent,,,2026-12-14T14:23:20Z,
 spijkerhofplein123,Spijkerhofplein 123,ST Makelaars,365000,2026-12-14T10:23:16Z,,,https://stmakelaars.nl/wonen/aanbod/spijkerhofplein-123-nijmegen-nn105746,,False,6538ST,Nijmegen,in verkoop genomen,2026-12-14T06:00:00,,only_agent,,,2026-12-14T09:23:16Z,
 semmelinkstraat55,Semmelinkstraat 55,,409000,,2026-12-12T04:16:11Z,,,https://www.funda.nl/detail/koop/nijmegen/appartement-semmelinkstraat-55/44615817/,False,,Nijmegen,,,email,other_agent,,,,2026-12-11T03:54:11Z
@@ -75,13 +77,13 @@ henrydunantstraat52,Henry Dunantstraat 52 -ong,Kolmeijer,27500,2026-12-10T17:47:
 nieuwstraat16a,Nieuwstraat 16-A,Kolmeijer,450000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/nieuwstraat-16-a/,,True,,Nijmegen,,,,only_agent,,,,
 javastraat51,Javastraat 51,Kolmeijer,925000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/javastraat-51/,,True,,Nijmegen,,,,only_agent,,,,
 smaragdstraat18,Smaragdstraat 18,Kolmeijer,395000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/smaragdstraat-18/,,True,,Nijmegen,,,,only_agent,,,,
-derdewalstraat89,Derde Walstraat 89,Kolmeijer,500000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/derde-walstraat-89/,,True,,Nijmegen,,,,only_agent,,,,
+derdewalstraat89,Derde Walstraat 89,Kolmeijer,500000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/derde-walstraat-89/,,True,,Nijmegen,onder bod,,,only_agent,,,,
 hillekensacker3051,Hillekensacker 3051,Kolmeijer,325000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/hillekensacker-3051/,,True,,Nijmegen,,,,only_agent,,,,
 faradaystraat5,Faradaystraat 5,Kolmeijer,585000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/faradaystraat-5/,,True,,Nijmegen,,,,only_agent,,,,
 etudestraat11,Etudestraat 11,Kolmeijer,425000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/etudestraat-11/,,True,,Nijmegen,,,,only_agent,,,,
 dommervanpoldersveldtweg34,Dommer van Poldersveldtweg 34,Kolmeijer,494500,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/dommer-van-poldersveldtweg-34/,,True,,Nijmegen,,,,only_agent,,,,
 jonagoldstraat63,Jonagoldstraat 63,Kolmeijer,425000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/jonagoldstraat-63/,,True,,Nijmegen,onder bod,,,only_agent,,,,
-bongerdstraat20,Bongerdstraat 20,Kolmeijer,300000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/bongerdstraat-20/,,True,,Nijmegen,,,,only_agent,,,,
+bongerdstraat20,Bongerdstraat 20,Kolmeijer,300000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/bongerdstraat-20/,,True,,Nijmegen,onder bod,,,only_agent,,,,
 jandewittstraat6,Jan de Wittstraat 6,Kolmeijer,235000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/jan-de-wittstraat-6/,,True,,Nijmegen,,,,only_agent,,,,
 tooropstraat166app4,"Tooropstraat 166, app. 4 -ong",Kolmeijer,210000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/tooropstraat-166-app-4-ong/,,True,,Nijmegen,,,,only_agent,,,,
 graafseweg87,Graafseweg 87,Kolmeijer,395000,2026-12-10T17:47:36Z,,,https://www.kolmeijernijmegen.nl/aanbod/graafseweg-87/,,True,,Nijmegen,,,,only_agent,,,,
