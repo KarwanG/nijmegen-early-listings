@@ -671,3 +671,15 @@ run_utc,source,status,pages,listings_total,listings_nijmegen_koop,new_houses,sec
 2026-12-14T18:23:19Z,Soeteman,ok,1,59,52,0,5.2,
 2026-12-14T18:23:19Z,Funda (website),blocked (captcha),0,0,0,0,3.1,
 2026-12-14T18:23:19Z,Funda (alert emails),ok,0,0,0,0,1.2,
+2026-12-14T19:23:34Z,Hans Janssen,ok,1,303,133,0,1.7,
+2026-12-14T19:23:34Z,Kolmeijer,ok,3,48,35,0,10.2,
+2026-12-14T19:23:34Z,InBeeld,ok,1,287,259,0,4.8,
+2026-12-14T19:23:34Z,Rob Disbergen,error,0,0,0,0,72.8,"ConnectTimeout: HTTPSConnectionPool(host='robdisbergen.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='robdisbergen.nl', port=443) at 0x7cec35148050>, 'Connection to robdisbergen.nl timed out. (connect timeout=30)'))"
+2026-12-14T19:23:34Z,Driessen,0 listings,1,0,0,0,4.0,
+2026-12-14T19:23:34Z,ST Makelaars,ok,1,45,20,0,4.3,
+2026-12-14T19:23:34Z,Wonen met Rutger,error,0,0,0,0,73.1,"ConnectionError: HTTPSConnectionPool(host='wonenmetrutger.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='wonenmetrutger.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-14T19:23:34Z,Hestia,0 listings,1,0,0,0,3.8,
+2026-12-14T19:23:34Z,Level2,ok,4,22,19,0,15.2,
+2026-12-14T19:23:34Z,Soeteman,error,0,0,0,0,73.4,"ConnectionError: HTTPSConnectionPool(host='soeteman.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='soeteman.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-14T19:23:34Z,Funda (website),blocked (captcha),0,0,0,0,3.2,
+2026-12-14T19:23:34Z,Funda (alert emails),ok,0,0,0,0,0.8,
