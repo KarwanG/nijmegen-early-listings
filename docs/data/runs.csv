@@ -1247,3 +1247,15 @@ run_utc,source,status,pages,listings_total,listings_nijmegen_koop,new_houses,sec
 2026-12-16T17:23:26Z,Soeteman,ok,1,60,53,0,4.2,
 2026-12-16T17:23:26Z,Funda (website),blocked (captcha),0,0,0,0,3.4,
 2026-12-16T17:23:26Z,Funda (alert emails),ok,0,0,0,0,1.8,
+2026-12-16T18:23:42Z,Hans Janssen,ok,1,302,136,0,1.2,
+2026-12-16T18:23:42Z,Kolmeijer,ok,3,48,35,0,9.6,
+2026-12-16T18:23:42Z,InBeeld,ok,1,288,260,0,4.2,
+2026-12-16T18:23:42Z,Rob Disbergen,error,0,0,0,0,72.7,"ConnectTimeout: HTTPSConnectionPool(host='robdisbergen.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='robdisbergen.nl', port=443) at 0x7f264e8a3530>, 'Connection to robdisbergen.nl timed out. (connect timeout=30)'))"
+2026-12-16T18:23:42Z,Driessen,0 listings,1,0,0,0,3.6,
+2026-12-16T18:23:42Z,ST Makelaars,ok,1,44,19,0,3.7,
+2026-12-16T18:23:42Z,Wonen met Rutger,error,0,0,0,0,73.1,"ConnectionError: HTTPSConnectionPool(host='wonenmetrutger.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='wonenmetrutger.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-16T18:23:42Z,Hestia,0 listings,1,0,0,0,3.4,
+2026-12-16T18:23:42Z,Level2,error,0,0,0,0,73.6,"ConnectTimeout: HTTPSConnectionPool(host='www.level2makelaars.nl', port=443): Max retries exceeded with url: /aanbod/woningaanbod/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.level2makelaars.nl', port=443) at 0x7f264e186540>, 'Connection to www.level2makelaars.nl timed out. (connect ti"
+2026-12-16T18:23:42Z,Soeteman,error,0,0,0,0,73.3,"ConnectionError: HTTPSConnectionPool(host='soeteman.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='soeteman.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-16T18:23:42Z,Funda (website),blocked (captcha),0,0,0,0,3.1,
+2026-12-16T18:23:42Z,Funda (alert emails),ok,0,0,0,0,1.7,
