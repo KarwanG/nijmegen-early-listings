@@ -1,4 +1,5 @@
 address_key,address,agent,price,first_seen_agent,first_seen_funda,hours_earlier,agent_url,funda_url,existing,postcode,city,agent_status,agent_date,funda_via,verdict,hours_earlier_min,hours_earlier_max,agent_prev_check,funda_window_start
+diamantstraat7,Diamantstraat 7,Soeteman,335000,2026-12-16T11:23:15Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/diamantstraat-7/,,False,,Nijmegen,beschikbaar,,,only_agent,,,2026-12-16T10:40:36Z,
 heidebloemstraat165,Heidebloemstraat 165,,300000,,2026-12-16T03:54:11Z,,,https://www.funda.nl/detail/koop/nijmegen/appartement-heidebloemstraat-165/80071545/,False,,Nijmegen,,,email,other_agent,,,,2026-12-15T03:48:25Z
 molenstraat98a3,Molenstraat 98 A3,,315000,,2026-12-16T03:54:11Z,,,https://www.funda.nl/detail/koop/nijmegen/appartement-molenstraat-98-a3/80071372/,False,,Nijmegen,,,email,other_agent,,,,2026-12-15T03:48:25Z
 tussenwoningtypecbouwnr23,Tussenwoning Type C Bouwnr 23,,435000,,2026-12-16T03:54:11Z,,,https://www.funda.nl/detail/koop/nijmegen/huis-tussenwoning-type-c-bouwnr-23/44617645/,False,,Nijmegen,,,email,other_agent,,,,2026-12-15T03:48:25Z
