@@ -1307,3 +1307,15 @@ run_utc,source,status,pages,listings_total,listings_nijmegen_koop,new_houses,sec
 2026-12-16T21:23:15Z,Soeteman,ok,1,60,53,0,4.1,
 2026-12-16T21:23:15Z,Funda (website),blocked (captcha),0,0,0,0,3.3,
 2026-12-16T21:23:15Z,Funda (alert emails),ok,0,0,0,0,1.4,
+2026-12-16T22:23:45Z,Hans Janssen,ok,1,302,136,0,1.7,
+2026-12-16T22:23:45Z,Kolmeijer,error,0,0,0,0,73.3,"ConnectionError: HTTPSConnectionPool(host='www.kolmeijernijmegen.nl', port=443): Max retries exceeded with url: /aanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='www.kolmeijernijmegen.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-16T22:23:45Z,InBeeld,ok,1,288,260,0,4.8,
+2026-12-16T22:23:45Z,Rob Disbergen,error,0,0,0,0,72.8,"ConnectTimeout: HTTPSConnectionPool(host='robdisbergen.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='robdisbergen.nl', port=443) at 0x7efe7b12be60>, 'Connection to robdisbergen.nl timed out. (connect timeout=30)'))"
+2026-12-16T22:23:45Z,Driessen,0 listings,1,0,0,0,3.9,
+2026-12-16T22:23:45Z,ST Makelaars,ok,1,44,19,0,4.1,
+2026-12-16T22:23:45Z,Wonen met Rutger,error,0,0,0,0,73.1,"ConnectionError: HTTPSConnectionPool(host='wonenmetrutger.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='wonenmetrutger.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-16T22:23:45Z,Hestia,0 listings,1,0,0,0,3.9,
+2026-12-16T22:23:45Z,Level2,error,0,0,0,0,73.7,"ConnectTimeout: HTTPSConnectionPool(host='www.level2makelaars.nl', port=443): Max retries exceeded with url: /aanbod/woningaanbod/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.level2makelaars.nl', port=443) at 0x7efe7b17caa0>, 'Connection to www.level2makelaars.nl timed out. (connect ti"
+2026-12-16T22:23:45Z,Soeteman,error,0,0,0,0,73.4,"ConnectionError: HTTPSConnectionPool(host='soeteman.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='soeteman.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-16T22:23:45Z,Funda (website),blocked (captcha),0,0,0,0,3.2,
+2026-12-16T22:23:45Z,Funda (alert emails),ok,0,0,0,0,0.9,
