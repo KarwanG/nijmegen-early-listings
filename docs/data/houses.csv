@@ -1,4 +1,5 @@
 address_key,address,agent,price,first_seen_agent,first_seen_funda,hours_earlier,agent_url,funda_url,existing,postcode,city,agent_status,agent_date,funda_via,verdict,hours_earlier_min,hours_earlier_max,agent_prev_check,funda_window_start
+doddendaal99,Doddendaal 99,ST Makelaars,1190000,2026-12-17T12:08:41Z,,,https://stmakelaars.nl/wonen/aanbod/doddendaal-99-nijmegen-nn105905,,False,6511DD,Nijmegen,in verkoop genomen,2026-12-17T06:00:00,,only_agent,,,2026-12-17T11:23:18Z,
 agaatstraat3,Agaatstraat 3,,325000,,2026-12-17T03:50:41Z,,,https://www.funda.nl/detail/koop/nijmegen/huis-agaatstraat-3/44618905/,False,,Nijmegen,,,email,other_agent,,,,2026-12-16T03:54:11Z
 degeerkamp1646,De Geerkamp 1646,,325000,,2026-12-17T03:50:41Z,,,https://www.funda.nl/detail/koop/nijmegen/huis-de-geerkamp-1646/44618992/,False,,Nijmegen,,,email,other_agent,,,,2026-12-16T03:54:11Z
 degeerkamp1502,De Geerkamp 1502,,325000,,2026-12-17T03:50:41Z,,,https://www.funda.nl/detail/koop/nijmegen/huis-de-geerkamp-1502/44618977/,False,,Nijmegen,,,email,other_agent,,,,2026-12-16T03:54:11Z
