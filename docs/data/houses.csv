@@ -1,4 +1,5 @@
 address_key,address,agent,price,first_seen_agent,first_seen_funda,hours_earlier,agent_url,funda_url,existing,postcode,city,agent_status,agent_date,funda_via,verdict,hours_earlier_min,hours_earlier_max,agent_prev_check,funda_window_start
+waterstraat175,Waterstraat 175,Soeteman,598000,2026-12-18T13:23:24Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/waterstraat-175/,,False,,Nijmegen,beschikbaar,,,only_agent,,,2026-12-18T11:48:41Z,
 vangoorstraat74,van Goorstraat 74,Hestia,775000,2026-12-17T23:23:14Z,2026-12-18T04:00:49Z,4.6,https://hestia.nl/object/van-goorstraat-74/,https://www.funda.nl/detail/koop/nijmegen/huis-van-goorstraat-74/44619114/,False,,Nijmegen,beschikbaar,,email,unclear,-19.5,5.6,2026-12-17T22:23:19Z,2026-12-17T03:50:41Z
 sintjorisstraat32,St. Jorisstraat 32,Soeteman,435000,2026-12-17T14:23:16Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/st-jorisstraat-32/,,False,,Nijmegen,beschikbaar,,,only_agent,,,2026-12-17T13:23:17Z,
 doddendaal99,Doddendaal 99,ST Makelaars,1190000,2026-12-17T12:08:41Z,2026-12-18T04:00:49Z,15.9,https://stmakelaars.nl/wonen/aanbod/doddendaal-99-nijmegen-nn105905,https://www.funda.nl/detail/koop/nijmegen/appartement-doddendaal-99/44619507/,False,6511DD,Nijmegen,in verkoop genomen,2026-12-17T06:00:00,email,unclear,-8.3,16.6,2026-12-17T11:23:18Z,2026-12-17T03:50:41Z
@@ -193,7 +194,7 @@ scheidemakershof39f,Scheidemakershof 39 F,Level2,269000,2026-12-10T17:47:36Z,,,h
 paterleijdekkersstraat88,Pater Leijdekkersstraat 88,Soeteman,725000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/pater-leijdekkersstraat-88/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 okapistraat35,Okapistraat 35,Soeteman,539000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/okapistraat-35/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 fretstraat11c,Fretstraat 11C,Soeteman,275000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/fretstraat-11c/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
-weezenhof6335,Weezenhof 6335,Soeteman,398000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/weezenhof-6335/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
+weezenhof6335,Weezenhof 6335,Soeteman,398000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/weezenhof-6335/,,True,,Nijmegen,onder bod,,,only_agent,,,,
 waalkade31,Waalkade 31,Soeteman,525000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/waalkade-31/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 tolhuis7428,Tolhuis 7428,Soeteman,465000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/tolhuis-7428/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 fenikshof17,Fenikshof 17,Soeteman,470000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/fenikshof-17/,,True,,Nijmegen,onder bod,,,only_agent,,,,
@@ -203,7 +204,7 @@ vondelstraat40a,Vondelstraat 40A,Soeteman,435000,2026-12-10T17:47:36Z,,,https://
 molukkenstraat188,Molukkenstraat 188,Soeteman,398000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/molukkenstraat-188/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 pieterpostplein6,Pieter Postplein 6,Soeteman,350000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/pieter-postplein-6/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 janvangalenstraat73,Jan van Galenstraat 73,Soeteman,550000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/jan-van-galenstraat-73/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
-broerweg78,Broerweg 78,Soeteman,425000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/broerweg-78/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
+broerweg78,Broerweg 78,Soeteman,425000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/broerweg-78/,,True,,Nijmegen,onder bod,,,only_agent,,,,
 rodekruislaan77,Rode Kruislaan 77,Soeteman,595000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/rode-kruislaan-77/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 hendrikhof14a,Hendrikhof 14A,Soeteman,525000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/hendrikhof-14a/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 groesbeekseweg188b,Groesbeekseweg 188B,Soeteman,375000,2026-12-10T17:47:36Z,,,https://soeteman.nl/woningaanbod/koop/nijmegen/groesbeekseweg-188b/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
