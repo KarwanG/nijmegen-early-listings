@@ -1883,3 +1883,15 @@ run_utc,source,status,pages,listings_total,listings_nijmegen_koop,new_houses,sec
 2026-12-18T20:23:21Z,Soeteman,ok,1,62,55,0,4.2,
 2026-12-18T20:23:21Z,Funda (website),blocked (captcha),0,0,0,0,3.0,
 2026-12-18T20:23:21Z,Funda (alert emails),ok,0,0,0,0,2.2,
+2026-12-18T21:23:42Z,Hans Janssen,ok,1,302,136,0,1.6,
+2026-12-18T21:23:42Z,Kolmeijer,error,0,0,0,0,73.0,"ConnectionError: HTTPSConnectionPool(host='www.kolmeijernijmegen.nl', port=443): Max retries exceeded with url: /aanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='www.kolmeijernijmegen.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-18T21:23:42Z,InBeeld,ok,1,289,261,0,4.8,
+2026-12-18T21:23:42Z,Rob Disbergen,0 listings,1,0,0,0,3.4,
+2026-12-18T21:23:42Z,Driessen,0 listings,1,0,0,0,3.9,
+2026-12-18T21:23:42Z,ST Makelaars,ok,1,44,19,0,4.1,
+2026-12-18T21:23:42Z,Wonen met Rutger,error,0,0,0,0,73.1,"ConnectionError: HTTPSConnectionPool(host='wonenmetrutger.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='wonenmetrutger.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-18T21:23:42Z,Hestia,0 listings,1,0,0,0,3.8,
+2026-12-18T21:23:42Z,Level2,error,0,0,0,0,73.9,"ConnectTimeout: HTTPSConnectionPool(host='www.level2makelaars.nl', port=443): Max retries exceeded with url: /aanbod/woningaanbod/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.level2makelaars.nl', port=443) at 0x7f13ea847bc0>, 'Connection to www.level2makelaars.nl timed out. (connect ti"
+2026-12-18T21:23:42Z,Soeteman,error,0,0,0,0,73.4,"ConnectionError: HTTPSConnectionPool(host='soeteman.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='soeteman.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-18T21:23:42Z,Funda (website),blocked (captcha),0,0,0,0,3.2,
+2026-12-18T21:23:42Z,Funda (alert emails),ok,0,0,0,0,1.7,
