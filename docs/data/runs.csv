@@ -2723,3 +2723,15 @@ run_utc,source,status,pages,listings_total,listings_nijmegen_koop,new_houses,sec
 2026-12-21T18:23:23Z,Soeteman,error,0,0,0,0,3.4,FetchError: HTTP 403 on https://soeteman.nl/woningaanbod/
 2026-12-21T18:23:23Z,Funda (website),blocked (captcha),0,0,0,0,3.3,
 2026-12-21T18:23:23Z,Funda (alert emails),ok,0,0,0,0,2.0,
+2026-12-21T19:23:22Z,Hans Janssen,ok,1,301,136,0,1.3,
+2026-12-21T19:23:22Z,Kolmeijer,ok,3,48,34,0,9.4,
+2026-12-21T19:23:22Z,InBeeld,ok,1,290,262,0,4.2,
+2026-12-21T19:23:22Z,Rob Disbergen,ok,1,6,6,0,3.6,
+2026-12-21T19:23:22Z,Driessen,0 listings,1,0,0,0,4.4,
+2026-12-21T19:23:22Z,ST Makelaars,ok,1,45,20,0,3.5,
+2026-12-21T19:23:22Z,Wonen met Rutger,ok,1,37,16,1,3.8,
+2026-12-21T19:23:22Z,Hestia,ok,1,135,96,0,3.9,
+2026-12-21T19:23:22Z,Level2,ok,3,19,17,0,10.8,
+2026-12-21T19:23:22Z,Soeteman,error,0,0,0,0,3.4,FetchError: HTTP 403 on https://soeteman.nl/woningaanbod/
+2026-12-21T19:23:22Z,Funda (website),blocked (captcha),0,0,0,0,3.3,
+2026-12-21T19:23:22Z,Funda (alert emails),ok,0,0,0,0,2.0,
