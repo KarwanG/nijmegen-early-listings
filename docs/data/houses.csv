@@ -1,4 +1,5 @@
 address_key,address,agent,price,first_seen_agent,first_seen_funda,hours_earlier,agent_url,funda_url,existing,postcode,city,agent_status,agent_date,funda_via,verdict,hours_earlier_min,hours_earlier_max,agent_prev_check,funda_window_start
+laanvanoostindie310,Laan van Oost-Indië 310,Rob Disbergen,800000,2026-12-22T10:23:25Z,,,https://robdisbergen.nl/aanbod/laan-van-oost-indie-310,,True,6541GZ,Nijmegen,te koop,2026-10-30,,only_agent,,,2026-12-22T08:23:21Z,
 burchtstraat68,Burchtstraat 68,Hans Janssen,497500,2026-12-22T09:23:38Z,,,https://www.hansjanssen.nl/wonen/object/burchtstraat-68-nijmegen/,,False,6511RH,Nijmegen,,,,only_agent,,,2026-12-22T08:23:21Z,
 ijsvogelpassage93,Ijsvogelpassage 93,,495000,,2026-12-22T04:15:13Z,,,https://www.funda.nl/detail/koop/nijmegen/appartement-ijsvogelpassage-93/44611806/,False,,Nijmegen,,,email,other_agent,,,,2026-12-20T04:08:43Z
 newtonstraat11,Newtonstraat 11,Wonen met Rutger,300000,2026-12-21T19:23:22Z,2026-12-22T04:15:13Z,8.9,https://wonenmetrutger.nl/woningaanbod/koop/nijmegen/newtonstraat-11/,https://www.funda.nl/detail/koop/nijmegen/appartement-newtonstraat-11/80075974/,False,6533KA,Nijmegen,beschikbaar,,email,unclear,-39.2,9.9,2026-12-21T18:23:23Z,2026-12-20T04:08:43Z
@@ -48,7 +49,7 @@ gerardnoodtstraat129a13,Gerard Noodtstraat 129 A 13,Hans Janssen,289000,2026-12-
 moormannstraat168,Moormannstraat 168,Hans Janssen,795000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/moormannstraat-168-lent/,,True,6663RM,Lent,,,,only_agent,,,,
 burghardtvandenberghstraat109,Burghardt van den Berghstraat 109,Hans Janssen,350000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/burghardt-van-den-berghstraat-109-nijmegen/,,True,6512DH,Nijmegen,onder bod,,,only_agent,,,,
 brederostraat59,Brederostraat 59,Hans Janssen,645000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/brederostraat-59-nijmegen/,,True,6531CC,Nijmegen,,,,only_agent,,,,
-oudemolenweg283,Oude Molenweg 283,Hans Janssen,340000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/oude-molenweg-283-nijmegen/,,True,6532BB,Nijmegen,,,,only_agent,,,,
+oudemolenweg283,Oude Molenweg 283,Hans Janssen,340000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/oude-molenweg-283-nijmegen/,,True,6532BB,Nijmegen,onder bod,,,only_agent,,,,
 lankforst2908,Lankforst 2908,Hans Janssen,419000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/lankforst-2908-nijmegen/,,True,6538HD,Nijmegen,,,,only_agent,,,,
 tooropstraat224,Tooropstraat 224,Hans Janssen,535000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/tooropstraat-224-nijmegen/,,True,6521NZ,Nijmegen,,,,only_agent,,,,
 malvert6367,Malvert 6367,Hans Janssen,319000,2026-12-10T17:47:36Z,,,https://www.hansjanssen.nl/wonen/object/malvert-6367-nijmegen/,,True,6538DZ,Nijmegen,,,,only_agent,,,,
@@ -186,13 +187,13 @@ plein194489,Plein 1944 89,Hestia,610000,2026-12-10T17:47:36Z,,,https://hestia.nl
 vantrieststraat14,van Trieststraat 14,Hestia,,2026-12-10T17:47:36Z,,,https://hestia.nl/object/van-trieststraat-14/,,True,,Nijmegen,beschikbaar,,,only_agent,,,,
 aldenhof4029,Aldenhof 4029,Level2,369500,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10895059-Aldenhof-4029/,,True,6537CE,Nijmegen,nieuw,,,only_agent,,,,
 weezenhof2111,Weezenhof 2111,Level2,565000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10671859-Weezenhof-2111/,,True,6536JR,Nijmegen,te koop,,,only_agent,,,,
-wilhelminasingel7,Wilhelminasingel 7,Level2,425000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10855105-Wilhelminasingel-7/,,True,6524AH,Nijmegen,onder bod,,,only_agent,,,,
+wilhelminasingel7,Wilhelminasingel 7,Level2,425000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10855105-Wilhelminasingel-7/,,True,6524AH,Nijmegen,verkocht,,,only_agent,,,,
 sintagnetenweg201,St. Agnetenweg 201,Level2,515000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10845243-St.-Agnetenweg-201/,,True,6545BH,Nijmegen,te koop,,,only_agent,,,,
 koninginnelaan48a,Koninginnelaan 48 A,Level2,344500,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10717249-Koninginnelaan-48A/,,True,6542ZT,Nijmegen,te koop,,,only_agent,,,,
 koninginnelaan48,Koninginnelaan 48,Level2,495000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10336224-Koninginnelaan-48/,,True,6542ZT,Nijmegen,te koop,,,only_agent,,,,
 nonnenstraat7,Nonnenstraat 7,Level2,415000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10547771-Nonnenstraat-7/,,True,6511VN,Nijmegen,te koop,,,only_agent,,,,
 molukkenstraat122,Molukkenstraat 122,Level2,450000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10765431-Molukkenstraat-122/,,True,6524NG,Nijmegen,te koop,,,only_agent,,,,
-zellersacker1209,Zellersacker 1209,Level2,375000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10774195-Zellersacker-1209/,,True,6546HJ,Nijmegen,onder bod,,,only_agent,,,,
+zellersacker1209,Zellersacker 1209,Level2,375000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10774195-Zellersacker-1209/,,True,6546HJ,Nijmegen,verkocht o.v.,,,only_agent,,,,
 kleinmarienburg8,Klein Mariënburg 8,Level2,375000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10705985-Klein-Marienburg-8/,,True,6511PL,Nijmegen,te koop,,,only_agent,,,,
 jandewittstraat4,Jan de Wittstraat 4,Level2,399000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10695879-Jan-de-Wittstraat-4/,,True,6512EJ,Nijmegen,verkocht,,,only_agent,,,,
 scheidemakershof39f,Scheidemakershof 39 F,Level2,269000,2026-12-10T17:47:36Z,,,https://www.level2makelaars.nl/aanbod/woningaanbod/nijmegen/koop/huis-10146622-Scheidemakershof-39F/,,True,6511KJ,Nijmegen,te koop,,,only_agent,,,,
