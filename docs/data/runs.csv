@@ -2987,3 +2987,15 @@ run_utc,source,status,pages,listings_total,listings_nijmegen_koop,new_houses,sec
 2026-12-22T16:23:25Z,Soeteman,error,0,0,0,0,3.4,FetchError: HTTP 403 on https://soeteman.nl/woningaanbod/
 2026-12-22T16:23:25Z,Funda (website),blocked (captcha),0,0,0,0,3.1,
 2026-12-22T16:23:25Z,Funda (alert emails),ok,0,0,0,0,2.0,
+2026-12-22T17:23:44Z,Hans Janssen,ok,1,298,133,0,1.1,
+2026-12-22T17:23:44Z,Kolmeijer,ok,3,48,34,0,9.6,
+2026-12-22T17:23:44Z,InBeeld,ok,1,290,262,0,4.3,
+2026-12-22T17:23:44Z,Rob Disbergen,error,0,0,0,0,72.7,"ConnectTimeout: HTTPSConnectionPool(host='robdisbergen.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='robdisbergen.nl', port=443) at 0x7f71b7354f80>, 'Connection to robdisbergen.nl timed out. (connect timeout=30)'))"
+2026-12-22T17:23:44Z,Driessen,0 listings,1,0,0,0,3.6,
+2026-12-22T17:23:44Z,ST Makelaars,ok,1,44,19,0,3.6,
+2026-12-22T17:23:44Z,Wonen met Rutger,error,0,0,0,0,73.0,"ConnectionError: HTTPSConnectionPool(host='wonenmetrutger.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='wonenmetrutger.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-22T17:23:44Z,Hestia,0 listings,1,0,0,0,3.4,
+2026-12-22T17:23:44Z,Level2,error,0,0,0,0,73.6,"ConnectTimeout: HTTPSConnectionPool(host='www.level2makelaars.nl', port=443): Max retries exceeded with url: /aanbod/woningaanbod/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.level2makelaars.nl', port=443) at 0x7f71b6cf52b0>, 'Connection to www.level2makelaars.nl timed out. (connect ti"
+2026-12-22T17:23:44Z,Soeteman,error,0,0,0,0,73.3,"ConnectionError: HTTPSConnectionPool(host='soeteman.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='soeteman.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-22T17:23:44Z,Funda (website),blocked (captcha),0,0,0,0,3.1,
+2026-12-22T17:23:44Z,Funda (alert emails),ok,0,0,0,0,5.4,
