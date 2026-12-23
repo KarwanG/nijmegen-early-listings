@@ -3227,3 +3227,15 @@ run_utc,source,status,pages,listings_total,listings_nijmegen_koop,new_houses,sec
 2026-12-23T11:23:37Z,Soeteman,error,0,0,0,0,73.3,"ConnectionError: HTTPSConnectionPool(host='soeteman.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='soeteman.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
 2026-12-23T11:23:37Z,Funda (website),blocked (captcha),0,0,0,0,3.2,
 2026-12-23T11:23:37Z,Funda (alert emails),ok,0,0,0,0,0.8,
+2026-12-23T12:23:37Z,Hans Janssen,ok,1,298,133,0,1.6,
+2026-12-23T12:23:37Z,Kolmeijer,ok,3,48,34,0,10.3,
+2026-12-23T12:23:37Z,InBeeld,ok,1,290,262,0,4.8,
+2026-12-23T12:23:37Z,Rob Disbergen,error,0,0,0,0,72.8,"ConnectTimeout: HTTPSConnectionPool(host='robdisbergen.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='robdisbergen.nl', port=443) at 0x7f2717720aa0>, 'Connection to robdisbergen.nl timed out. (connect timeout=30)'))"
+2026-12-23T12:23:37Z,Driessen,0 listings,1,0,0,0,4.0,
+2026-12-23T12:23:37Z,ST Makelaars,ok,1,44,19,0,4.1,
+2026-12-23T12:23:37Z,Wonen met Rutger,error,0,0,0,0,73.1,"ConnectionError: HTTPSConnectionPool(host='wonenmetrutger.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='wonenmetrutger.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-23T12:23:37Z,Hestia,0 listings,1,0,0,0,3.8,
+2026-12-23T12:23:37Z,Level2,ok,4,22,20,3,16.0,
+2026-12-23T12:23:37Z,Soeteman,error,0,0,0,0,73.4,"ConnectionError: HTTPSConnectionPool(host='soeteman.nl', port=443): Max retries exceeded with url: /woningaanbod/ (Caused by NewConnectionError(""HTTPSConnection(host='soeteman.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2026-12-23T12:23:37Z,Funda (website),blocked (captcha),0,0,0,0,3.2,
+2026-12-23T12:23:37Z,Funda (alert emails),ok,0,0,0,0,11.9,
