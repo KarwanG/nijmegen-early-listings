@@ -51,7 +51,8 @@
    "last_email_utc": "2026-12-24T04:04:07Z"
   },
   "last_run_utc": "2026-12-24T17:23:22Z",
-  "runs": 300
+  "runs": 300,
+  "finished": true
  },
  "houses": [
   {
